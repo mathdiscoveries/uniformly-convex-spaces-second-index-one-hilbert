@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert"
+  description: "Every uniformly convex real Banach space X with dim X >= 2 and second numerical index n'(X) = 1 is Hilbert, without assuming smoothness or n(X) = 0. Here n'(X) = 1 means every bounded operator T satisfies v(T) = dist(T, Z(X)) for Z(X) = {S : v(S) = 0}. By reflexivity and duality, every uniformly smooth real Banach space with dim X >= 2 and n'(X) = 1 is also Hilbert. For uniformly convex smooth X, any surjective linear isometry g satisfying the n'(X) = 1 equality at 3I +/- (g - g^{-1}) has g - g^{-1} in Z(X). Uniform convexity cannot be deleted without adding n(X) = 0: l_infinity^2 has n = n' = 1 and is not Hilbert. This settles Problem 10.5 of Kim, Lee, Martín and Merí for uniformly convex and uniformly smooth real Banach spaces of dimension >= 2; the general case stays open. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page and archive: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.FA"]
+  msc2020: ["46B20", "47A12"]
+
+sources:
+  - title: "Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
+    type: paper
+    location: "https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems for mathematical discovery and Lean 4 formalization."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated review)"
+  notes: "Checked via UniformlyConvexSpacesSecondIndexOneHilbert/Verify.lean (zero sorry, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "UniformlyConvexSpacesSecondIndexOneHilbert"
+  theorems:
+    - name: "claimA"
+      informal: "(A) Uniformly convex, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space."
+    - name: "claimB"
+      informal: "(B) Uniformly smooth, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space."
+    - name: "claimC"
+      informal: "(C) If `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then `g - g⁻¹ ∈ Z(X)`."
+    - name: "claimD"
+      informal: "(D) `ℓ∞²` (`Fin 2 → ℝ`, sup norm) has `n = n' = 1`; its norm is not from an inner product."

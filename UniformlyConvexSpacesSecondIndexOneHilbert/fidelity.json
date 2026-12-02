@@ -1,0 +1,152 @@
+{
+  "schema_version": 2,
+  "target": "UniformlyConvexSpacesSecondIndexOneHilbert",
+  "pinned_commit": "688afce",
+  "spec_commit": "7bace6d",
+  "sources_sha256": "23e4b6bd825265804d3ca4373551dcdb8cc660f8370241d21f496248cea695c2",
+  "packet_sha256": "8d93581cf98b53b40e25f6bd0e851aa583458be0b320b461cd08c402e6712a3c",
+  "first_reading_sha256": "82ec5a9a03a9ed273d6b280010a06687549bfcf3f1057971c3531a0d6c9c37a5",
+  "spec_author": {
+    "model": "claude-opus-5-5",
+    "family": "anthropic"
+  },
+  "auditors": [
+    {
+      "seat": "lean-auditor-blind",
+      "model": "gemini-4-neon-xhigh",
+      "family": "google",
+      "verdict": "PASS",
+      "blocking_reds": 0,
+      "first_reading_sha256": "82ec5a9a03a9ed273d6b280010a06687549bfcf3f1057971c3531a0d6c9c37a5"
+    }
+  ],
+  "scope": {
+    "ceiling": "Settles KLMM Problem 10.5 (Problem 9.5 in the 2017 revision, arXiv:1604.06198) affirmatively inside the class of uniformly convex real Banach spaces and inside the class of uniformly smooth real Banach spaces, any dimension >= 2, without assuming n(X) = 0; Problem 10.5 in full generality stays open; the l_inf^2 boundary (D) appears whenever (A) is stated.",
+    "covered": [
+      "C1 (claimA): uniformly convex real Banach space, dim X >= 2, n'(X) = 1 implies X is a Hilbert space (neither smoothness nor n(X) = 0 assumed)",
+      "C2 (claimB): uniformly smooth real Banach space, dim X >= 2, n'(X) = 1 implies X is a Hilbert space",
+      "C3 (claimC): uniformly convex smooth real Banach space and surjective linear isometry g with v(T) = dist(T, Z(X)) at both T = 3I + g - g^{-1} and T = 3I + g^{-1} - g implies g - g^{-1} in Z(X)",
+      "C4 (claimD): l_inf^2 (Fin 2 -> R with sup norm) has n = 1, n' = 1, and is not a Hilbert space, showing uniform convexity cannot be deleted in (A) without adding n(X) = 0"
+    ],
+    "not_covered": [
+      "KLMM Problem 10.5 / 9.5 in full generality (Banach spaces with n(X) = 0 and n'(X) = 1 without uniform convexity or uniform smoothness): stays open",
+      "Complex Banach spaces (standing convention of theorem.md: all Banach spaces are real)",
+      "Sections of theorem.md marked cited or outside the claim (dim X = 1 edge, converse KLMM Theorem 3.3, real L_p(0,1) for 1 < p < infinity and p != 2)"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "Let X be uniformly convex, dim X >= 2, n'(X) = 1. Then X is a Hilbert space. Neither smoothness of X nor n(X) = 0 is assumed.",
+      "lean_theorem": "UniformlyConvexSpacesSecondIndexOneHilbert.claimA",
+      "blind_theorem": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlyConvex_secondNumericalIndex_eq_one_hilbert",
+      "equiv_bridge": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimA",
+      "lean_statement_sha256": "f6e58f672957c4ba5d05e84645526bb507798ca9dd188cd1647e4c34a6cb7108",
+      "nonvacuous_witness": "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "notes": "Universe-polymorphic over real Banach spaces ([NormedAddCommGroup X] [NormedSpace ℝ X] [CompleteSpace X]). Uses Mathlib UniformConvexSpace (proved equivalent to theorem.md's closed-ball definition in ReadingCalls.uniformConvexSpace_iff_ball), cardinal dimension 2 ≤ Module.rank ℝ X (covering finite >= 2 and all infinite dimensions), exact secondNumericalIndex X = 1, and NormFromInnerProduct X (equivalent to Nonempty (InnerProductSpace ℝ X) in SpecEquiv.equiv_claimA). Assumes neither Smooth X nor numericalIndex X = 0. Non-vacuity witnessed by E2 = EuclideanSpace ℝ (Fin 2)."
+    },
+    {
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "Let X be uniformly smooth, dim X >= 2, n'(X) = 1. Then X is a Hilbert space.",
+      "lean_theorem": "UniformlyConvexSpacesSecondIndexOneHilbert.claimB",
+      "blind_theorem": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlySmooth_secondNumericalIndex_eq_one_hilbert",
+      "equiv_bridge": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimB",
+      "lean_statement_sha256": "ca48deefe592580058fab5b27c089d2661581f9ebd71f34ec2afd9e336b19618",
+      "nonvacuous_witness": "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "notes": "Universe-polymorphic over real Banach spaces. Formalizes uniform smoothness directly as uniform Fréchet differentiability of the norm on the unit sphere (matching theorem.md verbatim and identical to SpecBlind.IsUniformlySmooth), with 2 ≤ Module.rank ℝ X, secondNumericalIndex X = 1, and NormFromInnerProduct X. Bidirectional equivalence with SpecBlind proved in SpecEquiv.equiv_claimB; non-vacuity witnessed by E2."
+    },
+    {
+      "claim_id": "C3",
+      "is_main": true,
+      "informal_statement": "Let X be uniformly convex and smooth and g a surjective linear isometry of X. If v(T) = dist(T, Z(X)) for both T = 3I + g - g^{-1} and T = 3I + g^{-1} - g, then g - g^{-1} is in Z(X).",
+      "lean_theorem": "UniformlyConvexSpacesSecondIndexOneHilbert.claimC",
+      "blind_theorem": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlyConvex_smooth_isometry_skew_mem_zeroNumericalRadiusSet",
+      "equiv_bridge": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimC",
+      "lean_statement_sha256": "e63ec157deb5d0f8cd32031c3a2ccf11d20e892556ee1e87c389b01302e5f97d",
+      "nonvacuous_witness": "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "notes": "Universe-polymorphic over real Banach spaces with [UniformConvexSpace X], Smooth X, and surjective linear isometry g : X ≃ₗᵢ[ℝ] X. Assumes v(T) = Metric.infDist T (skewHermitian X) for both 3 • id + (g - g.symm) and 3 • id + (g.symm - g), yielding g - g.symm ∈ skewHermitian X. Carries no dimension bound, matching theorem.md (trivially true at dim 0 and dim 1 without pathology). Bidirectional equivalence proved in SpecEquiv.equiv_claimC; non-vacuity witnessed by E2 and id (and every isometry of E2 in claimC_hypotheses_E2)."
+    },
+    {
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "In (A), uniform convexity cannot be deleted without adding n(X) = 0: X = l_inf^2 has n'(X) = 1 and is not a Hilbert space. **Cited** from KLMM Example 2.2 (n(l_inf^2) = 1, hence Z = 0 and n' = n = 1), not newly proved.",
+      "lean_theorem": "UniformlyConvexSpacesSecondIndexOneHilbert.claimD",
+      "blind_theorem": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.lInfTwo_counterexample",
+      "equiv_bridge": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimD",
+      "lean_statement_sha256": "52a67be790340986ffb411efeda67bd478192d86a91c03ebfe374dfb16bb63c6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "notes": "0-binder closed proposition on Fin 2 → ℝ carrying Mathlib's sup (ℓ_∞²) norm (verified by ReadingCalls.norm_fin2) and automatic completeness (Pi.complete). Proves numericalIndex = 1 (capturing n(ℓ_∞²) = 1 and why n(X) = 0 fails), secondNumericalIndex = 1, and ¬ NormFromInnerProduct. Logically equivalent (SpecEquiv.equiv_claimD) to SpecBlind.lInfTwo_counterexample, whose extra conjuncts 2 ≤ rank and Z = {0} follow unconditionally from Fin 2 → ℝ and n = 1."
+    }
+  ],
+  "external_hypotheses": [],
+  "footgun_signoffs": [
+    {
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+      "justification": "SupSet.sSup on ℝ returns 0 only if the set is empty or unbounded above. For every state (x, f), |f (T x)| ≤ ‖f‖ * ‖T‖ * ‖x‖ = ‖T‖, so the set is always bounded above by ‖T‖. For every nontrivial X (ensured in claimA and claimB by 2 ≤ Module.rank ℝ X and in claimD on Fin 2 → ℝ), Hahn-Banach guarantees at least one state, so sSup is the true real supremum. In claimC when dim X = 0 (Subsingleton X), the unique operator is 0 and sSup ∅ = 0 gives the exact mathematical value v(0) = 0 with Z({0}) = {0}, leaving claimC trivially true without pathology.",
+      "blocking": false
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex",
+      "justification": "InfSet.sInf on ℝ returns 0 only if the set is empty or unbounded below. Used only in claimD on Fin 2 → ℝ, which is nontrivial: id has ‖id‖ = 1 (so the set {v(T) : ‖T‖ = 1} is nonempty) and every v(T) ≥ 0 (so it is bounded below by 0). Thus sInf is the true real infimum and no junk branch can trigger.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+      "justification": "HDiv.hDiv at Real divides numericalRadius T by Metric.infDist T (skewHermitian X) only for T ∉ skewHermitian X. Because 0 ∈ skewHermitian X (nonempty) and v(T) ≤ ‖T - S‖ for every S ∈ skewHermitian X, we have v(T) ≤ Metric.infDist T (skewHermitian X) and v(T) ≥ 0 for all T. Hence T ∉ skewHermitian X implies 0 < v(T) ≤ Metric.infDist T (skewHermitian X), so the denominator is strictly positive on every term in the set and real division by zero can never occur.",
+      "blocking": false
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+      "justification": "InfSet.sInf on ℝ returns 0 only if the set is empty or unbounded below. Used in claimA, claimB (where 2 ≤ Module.rank ℝ X implies Nontrivial X) and claimD (on Fin 2 → ℝ, rank 2). For every nontrivial X, v(id) = 1 ≠ 0 so id ∉ skewHermitian X (set is nonempty), and every ratio v(T) / dist(T, Z(X)) lies in (0, 1] (bounded below by 0). Even on trivial PUnit, sInf ∅ = 0 ≠ 1 (Sanity.secondNumericalIndex_punit_ne_one), so the empty-set value can never vacuously satisfy n'(X) = 1.",
+      "blocking": false
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalRadius",
+      "justification": "Extensionally identical to UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (SpecEquiv.blind_numericalRadius_eq): bounded above by ‖T‖ always, nonempty on every nontrivial space by Hahn-Banach, and yields the exact mathematical value v(0) = 0 on Subsingleton X in claimC.",
+      "blocking": false
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalIndex",
+      "justification": "Extensionally identical to UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex (SpecEquiv.blind_numericalIndex_eq): used only in lInfTwo_counterexample on Fin 2 → ℝ, where id ≠ 0 ensures nonemptiness and v(T) / ‖T‖ ≥ 0 bounds the set below by 0.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalIndex",
+      "justification": "HDiv.hDiv at Real divides numericalRadius T by ‖T‖ strictly over {T : X →L[ℝ] X | T ≠ 0}. Because X →L[ℝ] X is a NormedAddCommGroup, T ≠ 0 implies ‖T‖ ≠ 0 (in fact ‖T‖ > 0), so real division by zero can never occur; proved equal to Spec.numericalIndex in SpecEquiv.blind_numericalIndex_eq.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.secondNumericalIndex",
+      "justification": "Extensionally identical to UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (SpecEquiv.blind_secondNumericalIndex_eq): for every T ∉ zeroNumericalRadiusSet X, 0 < numericalRadius T ≤ Metric.infDist T (zeroNumericalRadiusSet X), so the denominator is strictly positive and division by zero never triggers.",
+      "blocking": false
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.secondNumericalIndex",
+      "justification": "Extensionally identical to UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (SpecEquiv.blind_secondNumericalIndex_eq): used only on nontrivial spaces (2 ≤ Module.rank ℝ X or Fin 2 → ℝ), where id ∉ zeroNumericalRadiusSet X ensures nonemptiness and all ratios lie in (0, 1], bounded below by 0.",
+      "blocking": false
+    }
+  ],
+  "backtranslation": {
+    "path": "UniformlyConvexSpacesSecondIndexOneHilbert/backtranslation.json",
+    "sha256": "095f3e966ab97fdf358e85f7258d592df4981ce2b0a31cbe870b109789c73e96",
+    "agreement": "exact"
+  }
+}

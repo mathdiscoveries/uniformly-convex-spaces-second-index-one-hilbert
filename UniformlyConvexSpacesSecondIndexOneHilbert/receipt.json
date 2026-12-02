@@ -1,0 +1,2833 @@
+{
+  "status": "PASS",
+  "mode": "full_kernel_build",
+  "pure_init_fast_path": false,
+  "verify_file": "UniformlyConvexSpacesSecondIndexOneHilbert/Verify.lean",
+  "declarations_verified": 231,
+  "axioms_stdout_sha256": "813479d6bffa910d360081d2eb8dfd242d5ec40f41b82af3280eae8a83978cd7",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Spec.lean",
+      "line": 34,
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex",
+      "api": "sInf",
+      "snippet": "sInf {r : ℝ | ∃ T : X →L[ℝ] X, ‖T‖ = 1 ∧ r = numericalRadius T}",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 27,
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+      "api": "sSup",
+      "snippet": "sSup {r : ℝ | ∃ (x : X) (f : StrongDual ℝ X), IsState x f ∧ r = |f (T x)|}",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 38,
+      "kind": "division_operator",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+      "snippet": "r = numericalRadius T / Metric.infDist T (skewHermitian X)}",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 37,
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+      "api": "sInf",
+      "snippet": "sInf {r : ℝ | ∃ T : X →L[ℝ] X, T ∉ skewHermitian X ∧",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecBlind",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalIndex",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "SpecBlind.lean",
+      "line": 63,
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalIndex",
+      "api": "sInf",
+      "snippet": "sInf ((fun T : X →L[ℝ] X => numericalRadius T / ‖T‖) '' { T : X →L[ℝ] X | T ≠ 0 })",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "SpecBlind.lean",
+      "line": 52,
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalRadius",
+      "api": "sSup",
+      "snippet": "sSup ((fun p : X × StrongDual ℝ X => |p.2 (T p.1)|) '' states X)",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "SpecBlind.lean",
+      "line": 69,
+      "kind": "division_operator",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.secondNumericalIndex",
+      "snippet": "numericalRadius T / Metric.infDist T (zeroNumericalRadiusSet X)) ''",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "SpecBlind.lean",
+      "line": 68,
+      "kind": "junk_value_api",
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.secondNumericalIndex",
+      "api": "sInf",
+      "snippet": "sInf ((fun T : X →L[ℝ] X =>",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 4,
+    "exact_lean_claims": 4,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 4,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "g11_summary": "4 of 4 claims exact in Lean",
+    "auditors_count": 1,
+    "errors": []
+  },
+  "fidelity_evidence_sha256": "bb871314a37301b015f7ab27388b0696a2b2b4a3d9b2142b99758c77187a1188",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Cardinal.instLE.le 2 (Module.rank Real X) →     Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →       UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X],   UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X →     Cardinal.instLE.le 2 (Module.rank Real X) →       Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →         UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   UniformlyConvexSpacesSecondIndexOneHilbert.Smooth X →     ∀ (g : LinearIsometryEquiv (RingHom.id Real) X X),       (∀ (T : ContinuousLinearMap (RingHom.id Real) X X),           Set.instMembership.mem               (Set.instInsert.insert                 (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))                   (instHSub.hSub g.toContinuousLinearEquiv.toContinuousLinearMap                     g.symm.toContinuousLinearEquiv.toContinuousLinearMap))                 (Set.instSingletonSet.singleton                   (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))                     (instHSub.hSub g.symm.toContinuousLinearEquiv.toContinuousLinearMap                       g.toContinuousLinearEquiv.toContinuousLinearMap))))               T →             Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)               (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X))) →         Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)           (instHSub.hSub g.toContinuousLinearEquiv.toContinuousLinearMap             g.symm.toContinuousLinearEquiv.toContinuousLinearMap)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimD": "And (Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex (Fin 2 → Real)) 1)   (And (Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (Fin 2 → Real)) 1)     (Not (UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (Fin 2 → Real))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_apply_apply_le_norm": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {f : StrongDual Real X},   Eq (ContinuousLinearMap.hasOpNorm.norm f) 1 →     ∀ {x : X},       Eq (inst.norm x) 1 →         ∀ (R : ContinuousLinearMap (RingHom.id Real) X X),           Real.instLE.le (abs (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe R x)))             (ContinuousLinearMap.hasOpNorm.norm R)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_apply_eq_one_of_vanish": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x : X},       Eq (inst.norm x) 1 →         ∀ {f : StrongDual Real X},           Eq (ContinuousLinearMap.hasOpNorm.norm f) 1 →             (∀ (S : ContinuousLinearMap (RingHom.id Real) X X),                 Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →                   Eq (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe S x)) 0) →               Eq (abs (ContinuousLinearMap.funLike.coe f x)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_apply_le_norm_of_norm_eq_one": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {f : StrongDual Real X},   Eq (ContinuousLinearMap.hasOpNorm.norm f) 1 →     ∀ (v : X), Real.instLE.le (abs (ContinuousLinearMap.funLike.coe f v)) (inst.norm v)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_apply_le_numericalRadius_linfty2": "∀ (T : ContinuousLinearMap (RingHom.id Real) (Fin 2 → Real) (Fin 2 → Real)) {x : Fin 2 → Real},   (∀ (j : Fin 2), Eq (abs (x j)) 1) →     ∀ (i : Fin 2),       Real.instLE.le (abs (ContinuousLinearMap.funLike.coe T x i))         (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_apply_le_of_ekeland": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] {K : Set X},   (∀ (S : ContinuousLinearMap (RingHom.id Real) X X),       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →         ∀ (z : X),           Set.instMembership.mem K z →             Set.instMembership.mem K (ContinuousLinearMap.funLike.coe (NormedSpace.exp S) z)) →     ∀ {f : StrongDual Real X},       Eq (ContinuousLinearMap.hasOpNorm.norm f) 1 →         ∀ {η : Real},           Real.instLE.le 0 η →             ∀ {x : X},               Eq (inst.norm x) 1 →                 Set.instMembership.mem K x →                   (∀ (z : X),                       Set.instMembership.mem K z →                         Real.instLE.le (ContinuousLinearMap.funLike.coe f z)                           (instHAdd.hAdd (ContinuousLinearMap.funLike.coe f x)                             (instHMul.hMul η (inst.norm (instHSub.hSub z x))))) →                     ∀ {S : ContinuousLinearMap (RingHom.id Real) X X},                       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →                         Real.instLE.le (abs (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe S x)))                           (instHMul.hMul η (inst.norm (ContinuousLinearMap.funLike.coe S x)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_apply_le_one": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {f : StrongDual Real X},   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm f) 1 →     ∀ {z : X}, Real.instLE.le (inst.norm z) 1 → Real.instLE.le (abs (ContinuousLinearMap.funLike.coe f z)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_besselCoeff_le": "∀ (t : Real) (k : Int),   Real.instLE.le (abs (UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff t k))     (instHMul.hMul (instHPow.hPow (1 / 2) k.natAbs) (UniformlyConvexSpacesSecondIndexOneHilbert.besselMajorant t k))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_besselCoeff_le_majorant": "∀ (t : Real) (k : Int),   Real.instLE.le (abs (UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff t k))     (UniformlyConvexSpacesSecondIndexOneHilbert.besselMajorant t k)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_besselCoeff_le_one": "∀ (t : Real) (k : Int), Real.instLE.le (abs (UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff t k)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_besselCoeff_le_one_add": "∀ (t : Real) (k : Int) (M : Nat),   Real.instLE.le (abs (UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff t k))     (instHAdd.hAdd 1       (instHMul.hMul (instHPow.hPow (1 / 2) M)         (instHMul.hMul (Real.exp (instHMul.hMul 2 (abs t))) (Real.exp (instHMul.hMul 2 (abs t))))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_besselTerm_le": "∀ (t : Real) (p : Prod Nat Nat),   Real.instLE.le (abs (UniformlyConvexSpacesSecondIndexOneHilbert.besselTerm t p))     (instHMul.hMul (instHPow.hPow (1 / 2) (UniformlyConvexSpacesSecondIndexOneHilbert.besselIndex p).natAbs)       (UniformlyConvexSpacesSecondIndexOneHilbert.besselWeight t p))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_half_add_abs_half_sub_le": "∀ {p q M : Real},   Real.instLE.le (abs p) M →     Real.instLE.le (abs q) M →       Real.instLE.le         (instHAdd.hAdd (abs (instHDiv.hDiv (instHAdd.hAdd p q) 2)) (abs (instHDiv.hDiv (instHSub.hSub p q) 2))) M",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_inner_le_numericalRadius": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace Real H] [CompleteSpace H]   (T : ContinuousLinearMap (RingHom.id Real) H H) (x : H),   Real.instLE.le (abs (inst_1.inner Real (ContinuousLinearMap.funLike.coe T x) x))     (instHMul.hMul (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T) (instHPow.hPow (inst.norm x) 2))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_state_apply_sub_inv_le": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {u : Units (ContinuousLinearMap (RingHom.id Real) X X)},   (∀ (k : Int),       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) (instHPow.hPow u k).val) →     ∀ {x : X} {f : StrongDual Real X},       UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →         Real.instLE.le           (abs             (ContinuousLinearMap.funLike.coe f               (ContinuousLinearMap.funLike.coe (instHSub.hSub u.val (Units.instInv.inv u).val) x)))           2",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.abs_tsum_alias_le_one": "∀ (t : Real) {n : Nat},   instLTNat.lt 0 n →     ∀ (k : Int),       Real.instLE.le         (abs           (tsum fun l =>             ite (Int.instDvd.dvd n.cast (instHSub.hSub l k))               (UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff t l) 0))         1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.add_mem_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {S T : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) T →       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) (instHAdd.hAdd S T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.apply_eq_norm_mul_apply_normalize": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (f : StrongDual Real X) {v : X},   Ne v 0 →     Eq (ContinuousLinearMap.funLike.coe f v)       (instHMul.hMul (inst.norm v)         (ContinuousLinearMap.funLike.coe f (instHSMul.hSMul (Real.instInv.inv (inst.norm v)) v)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.apply_eq_sum_single": "∀ {ι : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] (φ : StrongDual Real (ι → Real)) (v : ι → Real),   Eq (ContinuousLinearMap.funLike.coe φ v)     (Finset.univ.sum fun i => instHMul.hMul (v i) (ContinuousLinearMap.funLike.coe φ (Pi.single i 1)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.apply_le_of_ekeland": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] {K : Set X},   (∀ (S : ContinuousLinearMap (RingHom.id Real) X X),       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →         ∀ (z : X),           Set.instMembership.mem K z →             Set.instMembership.mem K (ContinuousLinearMap.funLike.coe (NormedSpace.exp S) z)) →     ∀ {f : StrongDual Real X},       Eq (ContinuousLinearMap.hasOpNorm.norm f) 1 →         ∀ {η : Real},           Real.instLE.le 0 η →             ∀ {x : X},               Eq (inst.norm x) 1 →                 Set.instMembership.mem K x →                   (∀ (z : X),                       Set.instMembership.mem K z →                         Real.instLE.le (ContinuousLinearMap.funLike.coe f z)                           (instHAdd.hAdd (ContinuousLinearMap.funLike.coe f x)                             (instHMul.hMul η (inst.norm (instHSub.hSub z x))))) →                     ∀ {S : ContinuousLinearMap (RingHom.id Real) X X},                       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →                         Real.instLE.le (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe S x))                           (instHMul.hMul η (inst.norm (ContinuousLinearMap.funLike.coe S x)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.apply_mem_closure_isometry_orbit": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {x₀ : X}   (g : LinearIsometryEquiv (RingHom.id Real) X X) {x : X},   Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀)) x →     Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀)) (EquivLike.toFunLike.coe g x)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.besselMajorant_nonneg": "∀ (t : Real) (k : Int), Real.instLE.le 0 (UniformlyConvexSpacesSecondIndexOneHilbert.besselMajorant t k)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.besselWeight_nonneg": "∀ (t : Real) (p : Prod Nat Nat), Real.instLE.le 0 (UniformlyConvexSpacesSecondIndexOneHilbert.besselWeight t p)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.cauchySeq_of_apply_tendsto_one": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace Real E] [UniformConvexSpace E]   {f : StrongDual Real E},   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm f) 1 →     ∀ {u : Nat → E},       (∀ (n : Nat), Real.instLE.le (inst.norm (u n)) 1) →         Filter.Tendsto (fun n => ContinuousLinearMap.funLike.coe f (u n)) Filter.atTop (nhds 1) → CauchySeq u",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_holds": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Cardinal.instLE.le 2 (Module.rank Real X) →     Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →       UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_holds": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X],   UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X →     Cardinal.instLE.le 2 (Module.rank Real X) →       Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →         UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_of_claimA": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   (∀ (Y : Type u) [inst : NormedAddCommGroup Y] [inst_2 : NormedSpace Real Y] [CompleteSpace Y] [UniformConvexSpace Y],       Cardinal.instLE.le 2 (Module.rank Real Y) →         Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex Y) 1 →           UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct Y) →     ∀ [CompleteSpace X],       UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X →         Cardinal.instLE.le 2 (Module.rank Real X) →           Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →             UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_holds": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   UniformlyConvexSpacesSecondIndexOneHilbert.Smooth X →     ∀ (g : LinearIsometryEquiv (RingHom.id Real) X X),       (∀ (T : ContinuousLinearMap (RingHom.id Real) X X),           Set.instMembership.mem               (Set.instInsert.insert                 (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))                   (instHSub.hSub g.toContinuousLinearEquiv.toContinuousLinearMap                     g.symm.toContinuousLinearEquiv.toContinuousLinearMap))                 (Set.instSingletonSet.singleton                   (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))                     (instHSub.hSub g.symm.toContinuousLinearEquiv.toContinuousLinearMap                       g.toContinuousLinearEquiv.toContinuousLinearMap))))               T →             Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)               (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X))) →         Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)           (instHSub.hSub g.toContinuousLinearEquiv.toContinuousLinearMap             g.symm.toContinuousLinearEquiv.toContinuousLinearMap)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimD_holds": "And (Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex (Fin 2 → Real)) 1)   (And (Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (Fin 2 → Real)) 1)     (Not (UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (Fin 2 → Real))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.commute_sub_inv_zpow": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (u : Units (ContinuousLinearMap (RingHom.id Real) X X)) (k : Int),   Commute (instHSub.hSub u.val (Units.instInv.inv u).val) (instHPow.hPow u k).val",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.continuous_numericalRadius": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Continuous UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_apply_eq_one": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace Real E] [UniformConvexSpace E] [CompleteSpace E]   {f : StrongDual Real E},   Eq (ContinuousLinearMap.hasOpNorm.norm f) 1 →     Exists fun u => And (Eq (inst.norm u) 1) (Eq (ContinuousLinearMap.funLike.coe f u) 1)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_apply_near_one": "∀ {Y : Type u_1} [inst : NormedAddCommGroup Y] [inst_1 : NormedSpace Real Y] {F : StrongDual Real (StrongDual Real Y)},   Eq (ContinuousLinearMap.hasOpNorm.norm F) 1 →     ∀ {r : Real},       Real.instLT.lt r 1 →         Exists fun h =>           And (Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm h) 1)             (Real.instLT.lt r (ContinuousLinearMap.funLike.coe F h))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_approx_of_norm_le_one": "∀ {Y : Type u_1} [inst : NormedAddCommGroup Y] [inst_1 : NormedSpace Real Y] {ι : Type u_2} [Fintype ι]   {F : StrongDual Real (StrongDual Real Y)},   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm F) 1 →     ∀ (f : ι → StrongDual Real Y) {δ : Real},       Real.instLT.lt 0 δ →         Exists fun y =>           And (Real.instLE.le (inst.norm y) 1)             (∀ (i : ι),               Real.instLT.lt                 (abs                   (instHSub.hSub (ContinuousLinearMap.funLike.coe (f i) y) (ContinuousLinearMap.funLike.coe F (f i))))                 δ)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_close_of_apply_near_one": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace Real E] [UniformConvexSpace E] {ε : Real},   Real.instLT.lt 0 ε →     Exists fun η =>       And (Real.instLT.lt 0 η)         (∀ (f : StrongDual Real E),           Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm f) 1 →             ∀ (u v : E),               Real.instLE.le (inst.norm u) 1 →                 Real.instLE.le (inst.norm v) 1 →                   Real.instLT.lt (instHSub.hSub 1 η) (ContinuousLinearMap.funLike.coe f u) →                     Real.instLT.lt (instHSub.hSub 1 η) (ContinuousLinearMap.funLike.coe f v) →                       Real.instLT.lt (inst.norm (instHSub.hSub u v)) ε)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_dual_eq_one": "∀ {V : Type u_2} [inst : SeminormedAddCommGroup V] [inst_1 : NormedSpace Real V] (x : V),   Ne (inst.norm x) 0 →     Exists fun g =>       And (Eq (ContinuousLinearMap.hasOpNorm.norm g) 1) (Eq (ContinuousLinearMap.funLike.coe g x) (inst.norm x))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_dual_le_one": "∀ {V : Type u_2} [inst : SeminormedAddCommGroup V] [inst_1 : NormedSpace Real V] (x : V),   Exists fun g =>     And (Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm g) 1)       (Eq (ContinuousLinearMap.funLike.coe g x) (inst.norm x))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_dual_ne_zero_of_notMem": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace Real E] {p : Submodule Real E},   IsClosed (Submodule.setLike.coe p) →     ∀ {x : E},       Not (SetLike.instMembership.mem p x) →         Exists fun f =>           And (Ne (ContinuousLinearMap.funLike.coe f x) 0)             (∀ (y : E), SetLike.instMembership.mem p y → Eq (ContinuousLinearMap.funLike.coe f y) 0)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_ekeland": "∀ {M : Type u_1} [inst : MetricSpace M] [CompleteSpace M] {f : M → Real},   LowerSemicontinuous f →     BddBelow (Set.range f) →       ∀ (x₀ : M) {ε : Real},         Real.instLT.lt 0 ε →           Exists fun x =>             And (Real.instLE.le (f x) (f x₀))               (∀ (y : M), Real.instLE.le (f x) (instHAdd.hAdd (f y) (instHMul.hMul ε (inst.dist x y))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_ekeland_max_of_isClosed": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [NormedSpace Real E] [CompleteSpace E] {K : Set E},   IsClosed K →     K.Nonempty →       ∀ {g : E → Real},         Continuous g →           BddAbove (Set.image g K) →             ∀ {η : Real},               Real.instLT.lt 0 η →                 Exists fun x =>                   And (Set.instMembership.mem K x)                     (∀ (z : E),                       Set.instMembership.mem K z →                         Real.instLE.le (g z) (instHAdd.hAdd (g x) (instHMul.hMul η (inst.norm (instHSub.hSub z x)))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_ekeland_strict": "∀ {M : Type u_1} [inst : MetricSpace M] [CompleteSpace M] {f : M → Real},   LowerSemicontinuous f →     BddBelow (Set.range f) →       ∀ (x₀ : M) {ε : Real},         Real.instLT.lt 0 ε →           Exists fun x =>             And (Real.instLE.le (f x) (f x₀))               (∀ (y : M), Ne y x → Real.instLT.lt (f x) (instHAdd.hAdd (f y) (instHMul.hMul ε (inst.dist x y))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_eq_inclusionInDoubleDual_of_norm_eq_one": "∀ {Y : Type u_1} [inst : NormedAddCommGroup Y] [inst_1 : NormedSpace Real Y] [CompleteSpace Y] [UniformConvexSpace Y]   {F : StrongDual Real (StrongDual Real Y)},   Eq (ContinuousLinearMap.hasOpNorm.norm F) 1 →     Exists fun y => Eq (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real Y) y) F",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_mem_closure_isometry_orbit_apply_ge": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x₀ : X},       Eq (inst.norm x₀) 1 →         ∀ {f : StrongDual Real X},           Eq (ContinuousLinearMap.hasOpNorm.norm f) 1 →             ∀ {η : Real},               Real.instLT.lt 0 η →                 Exists fun x =>                   And (Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀)) x)                     (Real.instLE.le (instHSub.hSub 1 (instHMul.hMul 2 η)) (ContinuousLinearMap.funLike.coe f x))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_ne_zero_mem_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Ne (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) (Set.instSingletonSet.singleton 0) →     Exists fun S => And (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S) (Ne S 0)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_norm_eq_one_lt_apply": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [Nontrivial X] (h : StrongDual Real X)   {η : Real},   Real.instLT.lt 0 η →     Exists fun y =>       And (Eq (inst.norm y) 1)         (Real.instLT.lt (instHSub.hSub (ContinuousLinearMap.hasOpNorm.norm h) η) (ContinuousLinearMap.funLike.coe h y))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_orbit_near": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [UniformConvexSpace X]   (u : Units (ContinuousLinearMap (RingHom.id Real) X X)),   (∀ (k : Int),       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) (instHPow.hPow u k).val) →     Eq         (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius           (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))             (instHSub.hSub u.val (Units.instInv.inv u).val)))         (Metric.infDist           (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))             (instHSub.hSub u.val (Units.instInv.inv u).val))           (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)) →       (Exists fun x => Exists fun f => UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f) →         ∀ {ε : Real},           Real.instLT.lt 0 ε →             Exists fun S =>               And (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S)                 (Exists fun x =>                   And (Eq (inst.norm x) 1)                     (∀ (k : Int),                       Real.instLE.le                         (inst.norm                           (ContinuousLinearMap.funLike.coe                             (instHSub.hSub                               (instHSub.hSub (instHSub.hSub u.val (Units.instInv.inv u).val)                                 (instHSMul.hSMul                                   (instHSub.hSub                                     (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius                                       (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))                                         (instHSub.hSub u.val (Units.instInv.inv u).val)))                                     3)                                   1))                               S)                             (ContinuousLinearMap.funLike.coe (instHPow.hPow u k).val x)))                         ε))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exists_state": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [Nontrivial X],   Exists fun x => Exists fun f => UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.expIso_apply": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [inst_2 : CompleteSpace X]   {S : ContinuousLinearMap (RingHom.id Real) X X}   (hS : Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S) (y : X),   Eq (EquivLike.toFunLike.coe (UniformlyConvexSpacesSecondIndexOneHilbert.expIso hS) y)     (ContinuousLinearMap.funLike.coe (NormedSpace.exp S) y)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exp_apply_mem_closure_isometry_orbit": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {x₀ : X} [CompleteSpace X]   {S : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     ∀ {x : X},       Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀)) x →         Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀))           (ContinuousLinearMap.funLike.coe (NormedSpace.exp S) x)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exp_mem_isometries": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   {S : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) (NormedSpace.exp S)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exp_mul_exp_neg": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   (S : ContinuousLinearMap (RingHom.id Real) X X),   Eq (instHMul.hMul (NormedSpace.exp S) (NormedSpace.exp (ContinuousLinearMap.neg.neg S))) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exp_mul_le_norm_exp_of_orbit": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   (u : Units (ContinuousLinearMap (RingHom.id Real) X X)) {M : Real},   Real.instLE.le 0 M →     (∀ (ε : Real),         GT.gt ε 0 →           Exists fun S =>             And (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S)               (Exists fun x =>                 And (Eq (inst.norm x) 1)                   (∀ (k : Int),                     Real.instLE.le                       (inst.norm                         (ContinuousLinearMap.funLike.coe                           (instHSub.hSub                             (instHSub.hSub (instHSub.hSub u.val (Units.instInv.inv u).val) (instHSMul.hSMul M 1)) S)                           (ContinuousLinearMap.funLike.coe (instHPow.hPow u k).val x)))                       ε))) →       ∀ {t : Real},         Real.instLE.le 0 t →           Real.instLE.le (Real.exp (instHMul.hMul t M))             (ContinuousLinearMap.hasOpNorm.norm               (NormedSpace.exp (instHSMul.hSMul t (instHSub.hSub u.val (Units.instInv.inv u).val))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exp_neg_mul_exp": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   (S : ContinuousLinearMap (RingHom.id Real) X X),   Eq (instHMul.hMul (NormedSpace.exp (ContinuousLinearMap.neg.neg S)) (NormedSpace.exp S)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.exp_smul_sub_smul_one": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   (A : ContinuousLinearMap (RingHom.id Real) X X) (M s : Real),   Eq (NormedSpace.exp (instHSMul.hSMul s (instHSub.hSub A (instHSMul.hSMul M 1))))     (instHSMul.hSMul (Real.exp (Real.instNeg.neg (instHMul.hMul s M))) (NormedSpace.exp (instHSMul.hSMul s A)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.hasSum_besselCoeff_mul_zpow": "∀ (t : Real) {w : Complex},   Ne w 0 →     HasSum       (fun k =>         instHMul.hMul (Complex.ofReal (UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff t k)) (instHPow.hPow w k))       (Complex.exp (instHMul.hMul (Complex.ofReal t) (instHSub.hSub w (Complex.instInv.inv w))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.hasSum_besselCoeff_smul": "∀ {𝔸 : Type u_1} [inst : NormedRing 𝔸] [inst_1 : NormedAlgebra Real 𝔸] [CompleteSpace 𝔸] (t : Real) (u : Units 𝔸),   HasSum (fun k => instHSMul.hSMul (UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff t k) (instHPow.hPow u k).val)     (NormedSpace.exp (instHSMul.hSMul t (instHSub.hSub u.val (Units.instInv.inv u).val)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.hasSum_besselMajorant": "∀ (t : Real),   HasSum (UniformlyConvexSpacesSecondIndexOneHilbert.besselMajorant t)     (instHMul.hMul (Real.exp (instHMul.hMul 2 (abs t))) (Real.exp (instHMul.hMul 2 (abs t))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.hasSum_besselWeight": "∀ (t : Real),   HasSum (UniformlyConvexSpacesSecondIndexOneHilbert.besselWeight t)     (instHMul.hMul (Real.exp (instHMul.hMul 2 (abs t))) (Real.exp (instHMul.hMul 2 (abs t))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.hasSum_fiber": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [CompleteSpace E] {f : Prod Nat Nat → E} {s : E},   HasSum f s → HasSum (fun k => tsum fun x => f x.val) s",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.hasSum_pow_div_factorial": "∀ (x : Real), HasSum (fun n => instHDiv.hDiv (instHPow.hPow x n) n.factorial.cast) (Real.exp x)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.hasSum_pow_div_factorial_mul": "∀ (x y : Real),   HasSum     (fun p =>       instHMul.hMul (instHDiv.hDiv (instHPow.hPow x p.fst) p.fst.factorial.cast)         (instHDiv.hDiv (instHPow.hPow y p.snd) p.snd.factorial.cast))     (instHMul.hMul (Real.exp x) (Real.exp y))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.id_notMem_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [Nontrivial X],   Not     (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)       (ContinuousLinearMap.id Real X))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.inclusionInDoubleDual_surjective": "∀ {Y : Type u_1} [inst : NormedAddCommGroup Y] [inst_1 : NormedSpace Real Y] [CompleteSpace Y] [UniformConvexSpace Y],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real Y))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.infDist_le_numericalRadius_of_eq_one": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ (T : ContinuousLinearMap (RingHom.id Real) X X),       Real.instLE.le (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X))         (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.infDist_pos_of_notMem": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {T : ContinuousLinearMap (RingHom.id Real) X X},   Not (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) T) →     Real.instLT.lt 0 (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.infDist_transpose": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real X)) →     ∀ (T : ContinuousLinearMap (RingHom.id Real) X X),       Eq         (Metric.infDist (ContinuousLinearMap.funLike.coe UniformlyConvexSpacesSecondIndexOneHilbert.transpose T)           (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian (StrongDual Real X)))         (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isClosed_isometries": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   IsClosed (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isClosed_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   IsClosed (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isState_comp_symm": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {x : X} {f : StrongDual Real X},   UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →     ∀ (g : LinearIsometryEquiv (RingHom.id Real) X X),       UniformlyConvexSpacesSecondIndexOneHilbert.IsState (EquivLike.toFunLike.coe g x)         (ContinuousLinearMap.comp f g.symm.toContinuousLinearEquiv.toContinuousLinearMap)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isState_inner": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace Real H] [CompleteSpace H] {x : H},   Eq (inst.norm x) 1 →     UniformlyConvexSpacesSecondIndexOneHilbert.IsState x (ContinuousLinearMap.funLike.coe (innerSL Real) x)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isState_linfty2": "∀ {x : Fin 2 → Real},   (∀ (j : Fin 2), Eq (abs (x j)) 1) →     ∀ (i : Fin 2),       UniformlyConvexSpacesSecondIndexOneHilbert.IsState x (instHSMul.hSMul (x i) (ContinuousLinearMap.proj i))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isState_neg": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {x : X} {f : StrongDual Real X},   UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →     UniformlyConvexSpacesSecondIndexOneHilbert.IsState (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x)       (ContinuousLinearMap.neg.neg f)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isState_normingDual": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {x : X},   Eq (inst.norm x) 1 →     UniformlyConvexSpacesSecondIndexOneHilbert.IsState x (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual x)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isState_unit": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {w : Units (ContinuousLinearMap (RingHom.id Real) X X)},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) w.val →     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) (Units.instInv.inv w).val →       ∀ {x : X} {f : StrongDual Real X},         UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →           UniformlyConvexSpacesSecondIndexOneHilbert.IsState (ContinuousLinearMap.funLike.coe w.val x)             (ContinuousLinearMap.comp f (Units.instInv.inv w).val)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.le_numericalRadius": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X) {x : X} {f : StrongDual Real X},   UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →     Real.instLE.le (abs (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe T x)))       (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.le_of_forall_pos_lt_le_add_mul": "∀ {a b C t₀ : Real},   Real.instLT.lt 0 t₀ →     (∀ (t : Real), Real.instLT.lt 0 t → Real.instLT.lt t t₀ → Real.instLE.le a (instHAdd.hAdd b (instHMul.hMul t C))) →       Real.instLE.le a b",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.linfty2_norm_eq_one": "∀ {x : Fin 2 → Real},   (∀ (j : Fin 2), Real.instLE.le (abs (x j)) 1) → ∀ {i : Fin 2}, Eq (abs (x i)) 1 → Eq (Pi.normedRing.norm x) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.lipschitzWith_numericalRadius": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   LipschitzWith 1 UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mem_closure_isometry_orbit": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x₀ y : X},       Eq (inst.norm x₀) 1 →         Eq (inst.norm y) 1 → Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀)) y",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mem_closure_of_state": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x : X} {j : StrongDual Real X} {z : X},       UniformlyConvexSpacesSecondIndexOneHilbert.IsState x j →         Eq (ContinuousLinearMap.funLike.coe j z) 0 →           Set.instMembership.mem             (closure               (Set.ofPred fun y =>                 Exists fun S =>                   And (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S)                     (Eq y (ContinuousLinearMap.funLike.coe S x))))             z",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mem_skewHermitian_of_inner": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace Real H] [CompleteSpace H]   (S : ContinuousLinearMap (RingHom.id Real) H H),   (∀ (x : H), Eq (inst_1.inner Real x (ContinuousLinearMap.funLike.coe S x)) 0) →     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian H) S",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mulI_mem_skewHermitian": "Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian Complex)   UniformlyConvexSpacesSecondIndexOneHilbert.mulI",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mulI_ne_zero": "Ne UniformlyConvexSpacesSecondIndexOneHilbert.mulI 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mul_mem_isometries": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {S T : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) S →     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) T →       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) (instHMul.hMul S T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.neg_mem_closure_isometry_orbit": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {x₀ x : X},   Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀)) x →     Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀))       (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_of_dual": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (StrongDual Real X) →     UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_apply_exp_sub_inv_apply_le": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   (u : Units (ContinuousLinearMap (RingHom.id Real) X X)) (B : ContinuousLinearMap (RingHom.id Real) X X) (x : X)   {d : Real},   (∀ (k : Int),       Real.instLE.le         (inst.norm (ContinuousLinearMap.funLike.coe B (ContinuousLinearMap.funLike.coe (instHPow.hPow u k).val x))) d) →     ∀ (s : Real),       Real.instLE.le         (inst.norm           (ContinuousLinearMap.funLike.coe B             (ContinuousLinearMap.funLike.coe               (NormedSpace.exp (instHSMul.hSMul s (instHSub.hSub u.val (Units.instInv.inv u).val))) x)))         (instHMul.hMul (instHMul.hMul (Real.exp (instHMul.hMul 2 (abs s))) (Real.exp (instHMul.hMul 2 (abs s)))) d)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_eq_abs_apply_of_vanish": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x : X},       Eq (inst.norm x) 1 →         ∀ {f : StrongDual Real X},           (∀ (S : ContinuousLinearMap (RingHom.id Real) X X),               Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →                 Eq (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe S x)) 0) →             Eq (ContinuousLinearMap.hasOpNorm.norm f) (abs (ContinuousLinearMap.funLike.coe f x))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_eq_of_mem_closure_isometry_orbit": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {x₀ x : X},   Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀)) x → Eq (inst.norm x) (inst.norm x₀)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_exp_apply_ge": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   {S : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     ∀ (y : X) (n : Nat),       instLTNat.lt 0 n →         Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm S) n.cast →           Real.instLE.le             (instHMul.hMul               (instHSub.hSub 1 (instHDiv.hDiv (instHPow.hPow (ContinuousLinearMap.hasOpNorm.norm S) 2) n.cast))               (inst.norm y))             (inst.norm (ContinuousLinearMap.funLike.coe (NormedSpace.exp S) y))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_exp_apply_sub_exp_apply_le": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   {L S : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     ∀ (x : X) {t C : Real},       Real.instLE.le 0 t →         (∀ (s : Real),             Set.instMembership.mem (Set.Icc 0 t) s →               Real.instLE.le                 (inst.norm                   (ContinuousLinearMap.funLike.coe (instHSub.hSub L S)                     (ContinuousLinearMap.funLike.coe (NormedSpace.exp (instHSMul.hSMul s L)) x)))                 C) →           Real.instLE.le             (inst.norm               (instHSub.hSub (ContinuousLinearMap.funLike.coe (NormedSpace.exp (instHSMul.hSMul t L)) x)                 (ContinuousLinearMap.funLike.coe (NormedSpace.exp (instHSMul.hSMul t S)) x)))             (instHMul.hMul C t)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_exp_mul_sub_inv": "∀ (t : Real) {w : Complex},   Eq (Complex.instNorm.norm w) 1 →     Eq       (Complex.instNorm.norm (Complex.exp (instHMul.hMul (Complex.ofReal t) (instHSub.hSub w (Complex.instInv.inv w)))))       1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_exp_smul_sub_inv_le": "∀ {𝔸 : Type u_1} [inst : NormedRing 𝔸] [inst_1 : NormedAlgebra Real 𝔸] [CompleteSpace 𝔸] (u : Units 𝔸),   (∀ (k : Int), Real.instLE.le (inst.norm (instHPow.hPow u k).val) 1) →     Exists fun a =>       Exists fun b =>         ∀ (t : Real),           Real.instLE.le 0 t →             Real.instLE.le               (inst.norm (NormedSpace.exp (instHSMul.hSMul t (instHSub.hSub u.val (Units.instInv.inv u).val))))               (instHAdd.hAdd a (instHMul.hMul b t))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_exp_smul_sub_inv_le_explicit": "∀ {𝔸 : Type u_1} [inst : NormedRing 𝔸] [inst_1 : NormedAlgebra Real 𝔸] [CompleteSpace 𝔸] (u : Units 𝔸),   (∀ (k : Int), Real.instLE.le (inst.norm (instHPow.hPow u k).val) 1) →     ∀ (t : Real),       Real.instLE.le (inst.norm (NormedSpace.exp (instHSMul.hSMul t (instHSub.hSub u.val (Units.instInv.inv u).val))))         (instHAdd.hAdd 4 (instHMul.hMul (instHDiv.hDiv 8 (Real.log 2)) (abs t)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_exp_smul_sub_inv_le_of_nat": "∀ {𝔸 : Type u_1} [inst : NormedRing 𝔸] [inst_1 : NormedAlgebra Real 𝔸] [CompleteSpace 𝔸] (t : Real) (u : Units 𝔸),   (∀ (k : Int), Real.instLE.le (inst.norm (instHPow.hPow u k).val) 1) →     ∀ (N : Nat),       Real.instLE.le (inst.norm (NormedSpace.exp (instHSMul.hSMul t (instHSub.hSub u.val (Units.instInv.inv u).val))))         (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 N.cast) 1)           (instHMul.hMul (instHPow.hPow (1 / 2) N)             (instHMul.hMul (Real.exp (instHMul.hMul 2 (abs t))) (Real.exp (instHMul.hMul 2 (abs t))))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_exp_sub_one_sub_le": "∀ {𝔸 : Type u_2} [inst : NormedRing 𝔸] [NormedAlgebra Real 𝔸] [CompleteSpace 𝔸] (x : 𝔸),   Real.instLE.le (inst.norm x) 1 →     Real.instLE.le (inst.norm (instHSub.hSub (instHSub.hSub (NormedSpace.exp x) 1) x)) (instHPow.hPow (inst.norm x) 2)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_fin2": "∀ (v : Fin 2 → Real), Eq (Pi.normedRing.norm v) (Real.instMax.max (abs (v 0)) (abs (v 1)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_half_smul": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (w : X),   Eq (inst.norm (instHSMul.hSMul (1 / 2) w)) (instHDiv.hDiv (inst.norm w) 2)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_inv_norm_smul_self": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {u : X},   Ne u 0 → Eq (inst.norm (instHSMul.hSMul (Real.instInv.inv (inst.norm u)) u)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_le_norm_add_apply": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {S : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     ∀ (z : X), Real.instLE.le (inst.norm z) (inst.norm (instHAdd.hAdd z (ContinuousLinearMap.funLike.coe S z)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_le_norm_exp_apply": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X]   {S : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     ∀ (y : X), Real.instLE.le (inst.norm y) (inst.norm (ContinuousLinearMap.funLike.coe (NormedSpace.exp S) y))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_le_numericalRadius_linfty2": "∀ (T : ContinuousLinearMap (RingHom.id Real) (Fin 2 → Real) (Fin 2 → Real)),   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm T) (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_le_one_of_mem_isometries": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {T : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) T →     Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm T) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_mulI": "Eq (ContinuousLinearMap.hasOpNorm.norm UniformlyConvexSpacesSecondIndexOneHilbert.mulI) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_normingDual_le": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (x : X),   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual x)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_normingDual_sub_le": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x : X},       Eq (inst.norm x) 1 →         ∀ (g k : LinearIsometryEquiv (RingHom.id Real) X X),           Real.instLE.le             (ContinuousLinearMap.hasOpNorm.norm               (instHSub.hSub (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual (EquivLike.toFunLike.coe g x))                 (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual (EquivLike.toFunLike.coe k x))))             (inst.norm (instHSub.hSub (EquivLike.toFunLike.coe g x) (EquivLike.toFunLike.coe k x)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_one_linf": "Eq (Pi.normedRing.norm fun x => 1) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_orbit_step_le": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {A S : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     ∀ {q δ η ε : Real},       Real.instLE.le 1 q →         Real.instLT.lt 0 δ →           Real.instLE.le (instHMul.hMul 2 δ) η →             Real.instLT.lt                 (ContinuousLinearMap.hasOpNorm.norm                   (instHSub.hSub (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X)) A) S))                 (instHAdd.hAdd q δ) →               (∀ (f : StrongDual Real X),                   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm f) 1 →                     ∀ (u v : X),                       Real.instLE.le (inst.norm u) 1 →                         Real.instLE.le (inst.norm v) 1 →                           Real.instLT.lt (instHSub.hSub 1 η) (ContinuousLinearMap.funLike.coe f u) →                             Real.instLT.lt (instHSub.hSub 1 η) (ContinuousLinearMap.funLike.coe f v) →                               Real.instLT.lt (inst.norm (instHSub.hSub u v)) ε) →                 ∀ {w : Units (ContinuousLinearMap (RingHom.id Real) X X)},                   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) w.val →                     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X)                         (Units.instInv.inv w).val →                       Commute A w.val →                         ∀ {x : X} {f : StrongDual Real X},                           UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →                             Real.instLT.lt (instHSub.hSub (instHSub.hSub q 3) δ)                                 (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe A x)) →                               Real.instLE.le                                 (inst.norm                                   (ContinuousLinearMap.funLike.coe                                     (instHSub.hSub (instHSub.hSub A (instHSMul.hSMul (instHSub.hSub q 3) 1)) S)                                     (ContinuousLinearMap.funLike.coe w.val x)))                                 (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd q δ) ε) δ)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_proj_linf": "∀ (i : Fin 2), Eq (ContinuousLinearMap.hasOpNorm.norm (ContinuousLinearMap.proj i)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_proj_linfty2": "∀ (i : Fin 2), Eq (ContinuousLinearMap.hasOpNorm.norm (ContinuousLinearMap.proj i)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_real": "∀ (T : ContinuousLinearMap (RingHom.id Real) Real Real),   Eq (ContinuousLinearMap.hasOpNorm.norm T) (abs (ContinuousLinearMap.funLike.coe T 1))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_sub_norm_le_norm_add": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [NormedSpace Real X] (a b : X),   Real.instLE.le (instHSub.hSub (inst.norm a) (inst.norm b)) (inst.norm (instHAdd.hAdd a b))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.norm_transpose": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X),   Eq     (ContinuousLinearMap.hasOpNorm.norm       (ContinuousLinearMap.funLike.coe UniformlyConvexSpacesSecondIndexOneHilbert.transpose T))     (ContinuousLinearMap.hasOpNorm.norm T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normingDual_apply_isometry_eq_symm": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ (g : LinearIsometryEquiv (RingHom.id Real) X X) {x : X},       Eq (inst.norm x) 1 →         Eq           (ContinuousLinearMap.funLike.coe (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual x)             (EquivLike.toFunLike.coe g x))           (ContinuousLinearMap.funLike.coe (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual x)             (EquivLike.toFunLike.coe g.symm x))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normingDual_apply_self": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (x : X),   Eq (ContinuousLinearMap.funLike.coe (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual x) x) (inst.norm x)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normingDual_comm": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {u v : X},       Eq (inst.norm u) 1 →         Eq (inst.norm v) 1 →           Eq (ContinuousLinearMap.funLike.coe (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual u) v)             (ContinuousLinearMap.funLike.coe (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual v) u)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normingDual_eq_of_isState": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x : X} {f : StrongDual Real X},       UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →         Eq (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual x) f",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normingDual_isometry_apply": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ (g : LinearIsometryEquiv (RingHom.id Real) X X) {x : X},       Eq (inst.norm x) 1 →         Eq (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual (EquivLike.toFunLike.coe g x))           (ContinuousLinearMap.comp (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual x)             g.symm.toContinuousLinearEquiv.toContinuousLinearMap)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normingDual_orbit_comm": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x : X},       Eq (inst.norm x) 1 →         ∀ (g k : LinearIsometryEquiv (RingHom.id Real) X X),           Eq             (ContinuousLinearMap.funLike.coe               (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual (EquivLike.toFunLike.coe g x))               (EquivLike.toFunLike.coe k x))             (ContinuousLinearMap.funLike.coe               (UniformlyConvexSpacesSecondIndexOneHilbert.normingDual (EquivLike.toFunLike.coe k x))               (EquivLike.toFunLike.coe g x))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_forall_exp_mul_le_norm_exp": "∀ {𝔸 : Type u_1} [inst : NormedRing 𝔸] [inst_1 : NormedAlgebra Real 𝔸] [CompleteSpace 𝔸] (u : Units 𝔸),   (∀ (k : Int), Real.instLE.le (inst.norm (instHPow.hPow u k).val) 1) →     ∀ {M : Real},       Real.instLT.lt 0 M →         Not           (∀ (t : Real),             Real.instLE.le 0 t →               Real.instLE.le (Real.exp (instHMul.hMul t M))                 (inst.norm (NormedSpace.exp (instHSMul.hSMul t (instHSub.hSub u.val (Units.instInv.inv u).val)))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_normFromInnerProduct_linfty2": "Not (UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (Fin 2 → Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_two_le_rank_real": "Not (Cardinal.instLE.le 2 (Module.rank Real Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_uniformConvexSpace_linf": "Not (UniformConvexSpace (Fin 2 → Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_bddBelow": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   BddBelow     (Set.ofPred fun r =>       Exists fun T =>         And (Eq (ContinuousLinearMap.hasOpNorm.norm T) 1)           (Eq r (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_complex": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex Complex) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_dual": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real X)) →     Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex (StrongDual Real X))       (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex X)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_eq_zero_iff": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [FiniteDimensional Real X] [Nontrivial X],   Iff (Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex X) 0)     (Ne (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) (Set.instSingletonSet.singleton 0))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_eq_zero_of": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {S : ContinuousLinearMap (RingHom.id Real) X X},   Eq (ContinuousLinearMap.hasOpNorm.norm S) 1 →     Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius S) 0 →       Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex X) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_linfty2": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex (Fin 2 → Real)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_add_le": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (S T : ContinuousLinearMap (RingHom.id Real) X X),   Real.instLE.le (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (instHAdd.hAdd S T))     (instHAdd.hAdd (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius S)       (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_bddAbove": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X),   BddAbove     (Set.ofPred fun r =>       Exists fun x =>         Exists fun f =>           And (UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f)             (Eq r (abs (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe T x)))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_eq_infDist_linfty2": "∀ (T : ContinuousLinearMap (RingHom.id Real) (Fin 2 → Real) (Fin 2 → Real)),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)     (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian (Fin 2 → Real)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_eq_infDist_of_eq_one": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ (T : ContinuousLinearMap (RingHom.id Real) X X),       Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)         (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_eq_infDist_of_inner": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace Real H] [CompleteSpace H]   (T : ContinuousLinearMap (RingHom.id Real) H H),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)     (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian H))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_eq_norm_linfty2": "∀ (T : ContinuousLinearMap (RingHom.id Real) (Fin 2 → Real) (Fin 2 → Real)),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T) (ContinuousLinearMap.hasOpNorm.norm T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_id": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [Nontrivial X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (ContinuousLinearMap.id Real X)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_le_add_norm_sub": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T S : ContinuousLinearMap (RingHom.id Real) X X),   Real.instLE.le (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)     (instHAdd.hAdd (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius S)       (ContinuousLinearMap.hasOpNorm.norm (instHSub.hSub T S)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_le_infDist": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X),   Real.instLE.le (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)     (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_le_norm": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X),   Real.instLE.le (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T) (ContinuousLinearMap.hasOpNorm.norm T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_le_of": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {T : ContinuousLinearMap (RingHom.id Real) X X} {M : Real},   Real.instLE.le 0 M →     (∀ (x : X) (f : StrongDual Real X),         UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →           Real.instLE.le (abs (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe T x))) M) →       Real.instLE.le (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T) M",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_neg": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (ContinuousLinearMap.neg.neg T))     (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_nonneg": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X),   Real.instLE.le 0 (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_smul": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (c : Real)   (T : ContinuousLinearMap (RingHom.id Real) X X),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (instHSMul.hSMul c T))     (instHMul.hMul (abs c) (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_smul_le": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (c : Real)   (T : ContinuousLinearMap (RingHom.id Real) X X),   Real.instLE.le (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (instHSMul.hSMul c T))     (instHMul.hMul (abs c) (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_transpose": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real X)) →     ∀ (T : ContinuousLinearMap (RingHom.id Real) X X),       Eq         (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius           (ContinuousLinearMap.funLike.coe UniformlyConvexSpacesSecondIndexOneHilbert.transpose T))         (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_zero": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius 0) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.one_le_abs_apply_add_of_skew": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x : X},       Eq (inst.norm x) 1 →         ∀ {f : StrongDual Real X},           Eq (ContinuousLinearMap.hasOpNorm.norm f) 1 →             ∀ {η : Real},               Real.instLE.le 0 η →                 (∀ (S : ContinuousLinearMap (RingHom.id Real) X X),                     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →                       Real.instLE.le (abs (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe S x)))                         (instHMul.hMul η (inst.norm (ContinuousLinearMap.funLike.coe S x)))) →                   Real.instLE.le 1 (instHAdd.hAdd (abs (ContinuousLinearMap.funLike.coe f x)) (instHMul.hMul 2 η))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.one_mem_isometries": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.real_apply": "∀ (T : ContinuousLinearMap (RingHom.id Real) Real Real) (x : Real),   Eq (ContinuousLinearMap.funLike.coe T x) (instHMul.hMul x (ContinuousLinearMap.funLike.coe T 1))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.real_eq_zero_iff": "∀ (T : ContinuousLinearMap (RingHom.id Real) Real Real), Iff (Eq T 0) (Eq (ContinuousLinearMap.funLike.coe T 1) 0)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_bddBelow": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   BddBelow     (Set.ofPred fun r =>       Exists fun T =>         And (Not (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) T))           (Eq r             (instHDiv.hDiv (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)               (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_complex": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex Complex) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_dual": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real X)) →     Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (StrongDual Real X))       (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_eq_one_iff": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [Nontrivial X],   Iff (Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1)     (∀ (T : ContinuousLinearMap (RingHom.id Real) X X),       Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)         (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_linfty2": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (Fin 2 → Real)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_of_inner": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace Real H] [CompleteSpace H] [Nontrivial H],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex H) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.self_mem_closure_isometry_orbit": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (x₀ : X),   Set.instMembership.mem (closure (Set.range fun g => EquivLike.toFunLike.coe g x₀)) x₀",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian_complex_ne": "Ne (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian Complex) (Set.instSingletonSet.singleton 0)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian_dual_eq_image": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real X)) →     Eq (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian (StrongDual Real X))       (Set.image (ContinuousLinearMap.funLike.coe UniformlyConvexSpacesSecondIndexOneHilbert.transpose)         (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian_linfty2": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian (Fin 2 → Real)) (Set.instSingletonSet.singleton 0)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.smoothMutant_all": "∀ (X : Type u_1) [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   UniformlyConvexSpacesSecondIndexOneHilbert.SmoothMutant X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.smooth_of_secondNumericalIndex_eq_one": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     UniformlyConvexSpacesSecondIndexOneHilbert.Smooth X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.smul_mem_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (c : Real)   {S : ContinuousLinearMap (RingHom.id Real) X X},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) (instHSMul.hSMul c S)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.state_apply_eq_inner": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace Real H] [CompleteSpace H] {x : H}   {f : StrongDual Real H},   UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →     ∀ (z : H), Eq (ContinuousLinearMap.funLike.coe f z) (inst_1.inner Real x z)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.state_apply_eq_zero_of_mem_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] {x : X} {f : StrongDual Real X}   {S : ContinuousLinearMap (RingHom.id Real) X X},   UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) S →       Eq (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe S x)) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.state_apply_le": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X) {x : X} {f : StrongDual Real X},   UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →     Real.instLE.le (abs (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe T x)))       (ContinuousLinearMap.hasOpNorm.norm T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.state_apply_sub_inv_nonpos": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X]   (u : Units (ContinuousLinearMap (RingHom.id Real) X X)),   (∀ (k : Int),       Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) (instHPow.hPow u k).val) →     Eq         (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius           (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))             (instHSub.hSub u.val (Units.instInv.inv u).val)))         (Metric.infDist           (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X))             (instHSub.hSub u.val (Units.instInv.inv u).val))           (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)) →       ∀ {x : X} {f : StrongDual Real X},         UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →           Real.instLE.le             (ContinuousLinearMap.funLike.coe f               (ContinuousLinearMap.funLike.coe (instHSub.hSub u.val (Units.instInv.inv u).val) x))             0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.state_apply_three_add": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (A : ContinuousLinearMap (RingHom.id Real) X X) {x : X} {f : StrongDual Real X},   UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →     Eq       (ContinuousLinearMap.funLike.coe f         (ContinuousLinearMap.funLike.coe (instHAdd.hAdd (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X)) A) x))       (instHAdd.hAdd 3 (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe A x)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.state_eq_of_secondNumericalIndex_eq_one": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ {x : X} {f g : StrongDual Real X},       UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f →         UniformlyConvexSpacesSecondIndexOneHilbert.IsState x g → Eq f g",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.summable_abs_besselCoeff": "∀ (t : Real), Summable fun k => abs (UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff t k)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.summable_abs_besselTerm": "∀ (t : Real), Summable fun p => abs (UniformlyConvexSpacesSecondIndexOneHilbert.besselTerm t p)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing_add_left": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ (u v w : X),       Eq (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing (instHAdd.hAdd u v) w)         (instHAdd.hAdd (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u w)           (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing v w))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing_add_right": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (u v w : X),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u (instHAdd.hAdd v w))     (instHAdd.hAdd (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u v)       (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u w))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing_comm": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ (u v : X),       Eq (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u v)         (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing v u)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing_self": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (u : X),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u u) (instHPow.hPow (inst.norm u) 2)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing_smul_left": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X] [UniformConvexSpace X],   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X) 1 →     ∀ (c : Real) (u v : X),       Eq (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing (instHSMul.hSMul c u) v)         (instHSMul.hSMul c (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u v))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing_smul_right": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (c : Real) (u v : X),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u (instHSMul.hSMul c v))     (instHSMul.hSMul c (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u v))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing_zero_left": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (v : X),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing 0 v) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing_zero_right": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (u : X),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing u 0) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.surjective_inclusionInDoubleDual_of_dual": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [CompleteSpace X],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real (StrongDual Real X))) →     Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real X))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.three_smul_id_apply": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (x : X),   Eq (ContinuousLinearMap.funLike.coe (instHSMul.hSMul 3 (ContinuousLinearMap.id Real X)) x)     (instHAdd.hAdd (instHAdd.hAdd x x) x)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose_apply": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   (T : ContinuousLinearMap (RingHom.id Real) X X) (f : StrongDual Real X) (x : X),   Eq     (ContinuousLinearMap.funLike.coe       (ContinuousLinearMap.funLike.coe         (ContinuousLinearMap.funLike.coe UniformlyConvexSpacesSecondIndexOneHilbert.transpose T) f)       x)     (ContinuousLinearMap.funLike.coe f (ContinuousLinearMap.funLike.coe T x))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose_mem_skewHermitian_iff": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real X)) →     ∀ (T : ContinuousLinearMap (RingHom.id Real) X X),       Iff         (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian (StrongDual Real X))           (ContinuousLinearMap.funLike.coe UniformlyConvexSpacesSecondIndexOneHilbert.transpose T))         (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) T)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose_surjective": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Function.Surjective (ContinuousLinearMap.funLike.coe (NormedSpace.inclusionInDoubleDual Real X)) →     Function.Surjective (ContinuousLinearMap.funLike.coe UniformlyConvexSpacesSecondIndexOneHilbert.transpose)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.two_le_rank_dual": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Cardinal.instLE.le 2 (Module.rank Real X) → Cardinal.instLE.le 2 (Module.rank Real (StrongDual Real X))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.two_le_rank_of_infinite": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Not (FiniteDimensional Real X) → And (Cardinal.instLE.le 2 (Module.rank Real X)) (Eq (Module.finrank Real X) 0)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.uniformConvexSpace_dual_of_uniformlySmooth": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X → UniformConvexSpace (StrongDual Real X)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.uniformConvexSpace_iff_ball": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Iff (UniformConvexSpace X) (UniformlyConvexSpacesSecondIndexOneHilbert.UniformlyConvexBall X)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.uniformlyConvexMutant_linf": "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlyConvexMutant (Fin 2 → Real)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.uniformlySmoothMutant_all": "∀ (X : Type u_1) [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmoothMutant X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.zero_mem_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.zpow_mem_isometries": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {u : Units (ContinuousLinearMap (RingHom.id Real) X X)},   Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) u.val →     Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) (Units.instInv.inv u).val →       ∀ (k : Int),         Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.isometries X) (instHPow.hPow u k).val",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth.modulus": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X],   UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X →     UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmoothModulus X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_hypotheses_E2": "And (CompleteSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2)   (And (UniformConvexSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2)     (And (Cardinal.instLE.le 2 (Module.rank Real UniformlyConvexSpacesSecondIndexOneHilbert.E2))       (Eq         (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex UniformlyConvexSpacesSecondIndexOneHilbert.E2)         1)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_nonvacuous": "Exists fun X =>   Exists fun x => Exists fun x_1 => Exists fun x_2 => Exists fun x_3 => Exists fun x_4 => Exists fun x => True",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_hypotheses_E2": "And (CompleteSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2)   (And (UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth UniformlyConvexSpacesSecondIndexOneHilbert.E2)     (And (Cardinal.instLE.le 2 (Module.rank Real UniformlyConvexSpacesSecondIndexOneHilbert.E2))       (Eq         (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex UniformlyConvexSpacesSecondIndexOneHilbert.E2)         1)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_nonvacuous": "Exists fun X =>   Exists fun x => Exists fun x_1 => Exists fun x_2 => Exists fun x_3 => Exists fun x_4 => Exists fun x => True",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_hypotheses_E2": "And (CompleteSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2)   (And (UniformConvexSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2)     (And (UniformlyConvexSpacesSecondIndexOneHilbert.Smooth UniformlyConvexSpacesSecondIndexOneHilbert.E2)       (∀         (g :           LinearIsometryEquiv (RingHom.id Real) UniformlyConvexSpacesSecondIndexOneHilbert.E2             UniformlyConvexSpacesSecondIndexOneHilbert.E2)         (T :           ContinuousLinearMap (RingHom.id Real) UniformlyConvexSpacesSecondIndexOneHilbert.E2             UniformlyConvexSpacesSecondIndexOneHilbert.E2),         Set.instMembership.mem             (Set.instInsert.insert               (instHAdd.hAdd                 (instHSMul.hSMul 3 (ContinuousLinearMap.id Real UniformlyConvexSpacesSecondIndexOneHilbert.E2))                 (instHSub.hSub g.toContinuousLinearEquiv.toContinuousLinearMap                   g.symm.toContinuousLinearEquiv.toContinuousLinearMap))               (Set.instSingletonSet.singleton                 (instHAdd.hAdd                   (instHSMul.hSMul 3 (ContinuousLinearMap.id Real UniformlyConvexSpacesSecondIndexOneHilbert.E2))                   (instHSub.hSub g.symm.toContinuousLinearEquiv.toContinuousLinearMap                     g.toContinuousLinearEquiv.toContinuousLinearMap))))             T →           Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)             (Metric.infDist T               (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian                 UniformlyConvexSpacesSecondIndexOneHilbert.E2)))))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_nonvacuous": "Exists fun X =>   Exists fun x =>     Exists fun x_1 => Exists fun x_2 => Exists fun x_3 => Exists fun x_4 => Exists fun g => Exists fun x => True",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.id_notMem_skewHermitian_complex": "Not   (Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian Complex)     (ContinuousLinearMap.id Real Complex))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isState_real_one": "UniformlyConvexSpacesSecondIndexOneHilbert.IsState 1 (ContinuousLinearMap.id Real Real)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mulI_mem_skewHermitian'": "Set.instMembership.mem (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian Complex)   UniformlyConvexSpacesSecondIndexOneHilbert.mulI",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_E2": "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct UniformlyConvexSpacesSecondIndexOneHilbert.E2",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_complex": "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct Complex",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_of_inner": "∀ (E : Type u_1) [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace Real E],   UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct E",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_neg_one": "Not (UniformlyConvexSpacesSecondIndexOneHilbert.IsState (-1) (ContinuousLinearMap.id Real Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_rescaled": "Not (UniformlyConvexSpacesSecondIndexOneHilbert.IsState 2 (instHSMul.hSMul (1 / 2) (ContinuousLinearMap.id Real Real)))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_zero": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] (f : StrongDual Real X),   Not (UniformlyConvexSpacesSecondIndexOneHilbert.IsState 0 f)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_normFromInnerProduct_linf": "Not (UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (Fin 2 → Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_normFromInnerProduct_sup": "Not (UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (Prod Real Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_smooth_linf": "Not (UniformlyConvexSpacesSecondIndexOneHilbert.Smooth (Fin 2 → Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_uniformlySmooth_linf": "Not (UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth (Fin 2 → Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_complex'": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex Complex) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_real": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex Real) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_real_ne_zero": "Ne (UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex Real) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_eq_infDist_real": "∀ (T : ContinuousLinearMap (RingHom.id Real) Real Real),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T)     (Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian Real))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_id_ne_zero": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X] [Nontrivial X],   Ne (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (ContinuousLinearMap.id Real X)) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_mulI": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius UniformlyConvexSpacesSecondIndexOneHilbert.mulI) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_mulI_ne_norm": "Ne (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius UniformlyConvexSpacesSecondIndexOneHilbert.mulI)   (ContinuousLinearMap.hasOpNorm.norm UniformlyConvexSpacesSecondIndexOneHilbert.mulI)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_real": "∀ (T : ContinuousLinearMap (RingHom.id Real) Real Real),   Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T) (abs (ContinuousLinearMap.funLike.coe T 1))",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_real_id": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (ContinuousLinearMap.id Real Real)) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_E2": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex UniformlyConvexSpacesSecondIndexOneHilbert.E2) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_punit": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex PUnit) 0",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_punit_ne_one": "Ne (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex PUnit) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_real": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex Real) 1",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian_real": "Eq (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian Real) (Set.instSingletonSet.singleton 0)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.smooth_of_inner": "∀ (H : Type u_1) [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace Real H] [CompleteSpace H],   UniformlyConvexSpacesSecondIndexOneHilbert.Smooth H",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.uniformlySmooth_of_inner": "∀ (H : Type u_1) [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace Real H],   UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth H"
+    },
+    "trusted_definition_surface": [
+      "UniformlyConvexSpacesSecondIndexOneHilbert.E2 (UniformlyConvexSpacesSecondIndexOneHilbert.Sanity)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.IsState (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.Smooth (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SmoothMutant (UniformlyConvexSpacesSecondIndexOneHilbert.ReadingCalls)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlyConvexBall (UniformlyConvexSpacesSecondIndexOneHilbert.ReadingCalls)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlyConvexMutant (UniformlyConvexSpacesSecondIndexOneHilbert.ReadingCalls)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmoothModulus (UniformlyConvexSpacesSecondIndexOneHilbert.Sanity)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmoothMutant (UniformlyConvexSpacesSecondIndexOneHilbert.ReadingCalls)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.besselCoeff (UniformlyConvexSpacesSecondIndexOneHilbert.Bessel)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.besselIndex (UniformlyConvexSpacesSecondIndexOneHilbert.Bessel)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.besselMajorant (UniformlyConvexSpacesSecondIndexOneHilbert.Bessel)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.besselTerm (UniformlyConvexSpacesSecondIndexOneHilbert.Bessel)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.besselWeight (UniformlyConvexSpacesSecondIndexOneHilbert.Bessel)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.expIso (UniformlyConvexSpacesSecondIndexOneHilbert.Iso)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.expIso._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.Iso)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.expIso._proof_2 (UniformlyConvexSpacesSecondIndexOneHilbert.Iso)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.expIso._proof_3 (UniformlyConvexSpacesSecondIndexOneHilbert.Iso)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.expIso._proof_4 (UniformlyConvexSpacesSecondIndexOneHilbert.Iso)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.expIso._proof_5 (UniformlyConvexSpacesSecondIndexOneHilbert.Iso)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.expIso._proof_6 (UniformlyConvexSpacesSecondIndexOneHilbert.Iso)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isometries (UniformlyConvexSpacesSecondIndexOneHilbert.Iso)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mulI (UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normingDual (UniformlyConvexSpacesSecondIndexOneHilbert.ClaimA)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian (UniformlyConvexSpacesSecondIndexOneHilbert.Defs)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.supportPairing (UniformlyConvexSpacesSecondIndexOneHilbert.ClaimA)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_10 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_11 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_12 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_13 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_2 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_3 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_4 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_5 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_6 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_7 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_8 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.transpose._proof_9 (UniformlyConvexSpacesSecondIndexOneHilbert.DualIndex)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.Bessel.0.UniformlyConvexSpacesSecondIndexOneHilbert.besselWeight._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.Bessel)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.ClaimA.0.UniformlyConvexSpacesSecondIndexOneHilbert.normingDual._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.ClaimA)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert.0.UniformlyConvexSpacesSecondIndexOneHilbert.mulI._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert.0.UniformlyConvexSpacesSecondIndexOneHilbert.mulI._proof_2 (UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert.0.UniformlyConvexSpacesSecondIndexOneHilbert.mulI._proof_3 (UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert.0.UniformlyConvexSpacesSecondIndexOneHilbert.mulI._proof_4 (UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert.0.UniformlyConvexSpacesSecondIndexOneHilbert.mulI._proof_5 (UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert.0.UniformlyConvexSpacesSecondIndexOneHilbert.mulI._proof_6 (UniformlyConvexSpacesSecondIndexOneHilbert.Hilbert)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.ReadingCalls.0.UniformlyConvexSpacesSecondIndexOneHilbert.UniformlyConvexBall._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.ReadingCalls)",
+      "_private.UniformlyConvexSpacesSecondIndexOneHilbert.Sanity.0.UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmoothModulus._proof_1 (UniformlyConvexSpacesSecondIndexOneHilbert.Sanity)"
+    ],
+    "custom_definition_count": 56,
+    "spec_comparator_checked": 14,
+    "spec_mismatches": [],
+    "stderr_tail": ""
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "UniformlyConvexSpacesSecondIndexOneHilbert.Spec",
+    "statements": {
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [CompleteSpace X] [UniformConvexSpace X], 2 ≤ Module.rank ℝ X → UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = 1 → UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [CompleteSpace X], UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X → 2 ≤ Module.rank ℝ X → UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = 1 → UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [CompleteSpace X] [UniformConvexSpace X], UniformlyConvexSpacesSecondIndexOneHilbert.Smooth X → ∀ (g : X ≃ₗᵢ[ℝ] X), (∀ T ∈ {3 • ContinuousLinearMap.id ℝ X + (↑↑g - ↑↑g.symm), 3 • ContinuousLinearMap.id ℝ X + (↑↑g.symm - ↑↑g)}, UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T = Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)) → ↑↑g - ↑↑g.symm ∈ UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimD": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex (Fin 2 → ℝ) = 1 ∧ UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (Fin 2 → ℝ) = 1 ∧ ¬UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (Fin 2 → ℝ)"
+    },
+    "statement_sha256": {
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA": "f6e58f672957c4ba5d05e84645526bb507798ca9dd188cd1647e4c34a6cb7108",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB": "ca48deefe592580058fab5b27c089d2661581f9ebd71f34ec2afd9e336b19618",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC": "e63ec157deb5d0f8cd32031c3a2ccf11d20e892556ee1e87c389b01302e5f97d",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimD": "52a67be790340986ffb411efeda67bd478192d86a91c03ebfe374dfb16bb63c6"
+    },
+    "binders": {
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA": 7,
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB": 7,
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC": 8,
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimD": 0
+    },
+    "nonvacuity": {
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA": "∃ (X : Type u) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (_ : CompleteSpace X) (_ : UniformConvexSpace X) (_ : 2 ≤ Module.rank ℝ X) (_ : UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = 1), True",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB": "∃ (X : Type u) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (_ : CompleteSpace X) (_ : UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X) (_ : 2 ≤ Module.rank ℝ X) (_ : UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = 1), True",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC": "∃ (X : Type u) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (_ : CompleteSpace X) (_ : UniformConvexSpace X) (_ : UniformlyConvexSpacesSecondIndexOneHilbert.Smooth X) (g : X ≃ₗᵢ[ℝ] X) (_ : ∀ T ∈ {3 • ContinuousLinearMap.id ℝ X + (↑↑g - ↑↑g.symm), 3 • ContinuousLinearMap.id ℝ X + (↑↑g.symm - ↑↑g)}, UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T = Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)), True",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimD": "True"
+    },
+    "witnesses": {
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA": [
+        "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_nonvacuous"
+      ],
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB": [
+        "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_nonvacuous"
+      ],
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC": [
+        "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_nonvacuous"
+      ],
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimD": []
+    },
+    "surface": [
+      "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.IsState",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.Smooth",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex"
+    ],
+    "footguns": [
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.Spec",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.Spec",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.Spec",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.Spec",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecBlind",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalIndex",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecBlind",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalIndex",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecBlind",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.numericalRadius",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecBlind",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.secondNumericalIndex",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecBlind",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UniformlyConvexSpacesSecondIndexOneHilbertBlind.secondNumericalIndex",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.mulI"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_mulI",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius UniformlyConvexSpacesSecondIndexOneHilbert.mulI = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.mulI"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_mulI_ne_norm",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius UniformlyConvexSpacesSecondIndexOneHilbert.mulI ≠ ‖UniformlyConvexSpacesSecondIndexOneHilbert.mulI‖"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_punit_ne_one",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex PUnit.{u_1 + 1} ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex._proof_1"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex.eq_1",
+        "statement": "∀ (X : Type u_1) [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X], UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = sInf {r : ℝ | ∃ T ∉ UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X, r = UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T / Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.E2",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_hypotheses_E2",
+        "statement": "CompleteSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ UniformConvexSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ 2 ≤ Module.rank ℝ UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex UniformlyConvexSpacesSecondIndexOneHilbert.E2 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.IsState"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_neg_one",
+        "statement": "¬UniformlyConvexSpacesSecondIndexOneHilbert.IsState (-1) (ContinuousLinearMap.id ℝ ℝ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_real",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex ℝ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.uniformlySmooth_of_inner",
+        "statement": "∀ (H : Type u_1) [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℝ H], UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth H"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.Smooth",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_nonvacuous",
+        "statement": "∃ (X : Type) (x : NormedAddCommGroup X) (x_1 : NormedSpace ℝ X) (_ : CompleteSpace X) (_ : UniformConvexSpace X) (_ : UniformlyConvexSpacesSecondIndexOneHilbert.Smooth X) (g : X ≃ₗᵢ[ℝ] X) (_ : ∀ T ∈ {3 • ContinuousLinearMap.id ℝ X + (↑↑g - ↑↑g.symm), 3 • ContinuousLinearMap.id ℝ X + (↑↑g.symm - ↑↑g)}, UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T = Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_real",
+        "statement": "∀ (T : ℝ →L[ℝ] ℝ), UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T = |T 1|"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.Smooth"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.smooth_of_inner",
+        "statement": "∀ (H : Type u_1) [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℝ H] [CompleteSpace H], UniformlyConvexSpacesSecondIndexOneHilbert.Smooth H"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.E2"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.instNontrivialE2",
+        "statement": "Nontrivial UniformlyConvexSpacesSecondIndexOneHilbert.E2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian_real",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian ℝ = {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex.eq_1",
+        "statement": "∀ (X : Type u_1) [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X], UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex X = sInf {r : ℝ | ∃ (T : X →L[ℝ] X), ‖T‖ = 1 ∧ r = UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.IsState"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_zero",
+        "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] (f : StrongDual ℝ X), ¬UniformlyConvexSpacesSecondIndexOneHilbert.IsState 0 f"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.IsState"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_rescaled",
+        "statement": "¬UniformlyConvexSpacesSecondIndexOneHilbert.IsState 2 ((1 / 2) • ContinuousLinearMap.id ℝ ℝ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_punit",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex PUnit.{u_1 + 1} = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_real_id",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (ContinuousLinearMap.id ℝ ℝ) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.mulI"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.mulI_mem_skewHermitian'",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.mulI ∈ UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian ℂ"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.not_normFromInnerProduct_sup",
+        "statement": "¬UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (ℝ × ℝ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.E2",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.Smooth",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_hypotheses_E2",
+        "statement": "CompleteSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ UniformConvexSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ UniformlyConvexSpacesSecondIndexOneHilbert.Smooth UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ ∀ (g : UniformlyConvexSpacesSecondIndexOneHilbert.E2 ≃ₗᵢ[ℝ] UniformlyConvexSpacesSecondIndexOneHilbert.E2), ∀ T ∈ {3 • ContinuousLinearMap.id ℝ UniformlyConvexSpacesSecondIndexOneHilbert.E2 + (↑↑g - ↑↑g.symm), 3 • ContinuousLinearMap.id ℝ UniformlyConvexSpacesSecondIndexOneHilbert.E2 + (↑↑g.symm - ↑↑g)}, UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T = Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian UniformlyConvexSpacesSecondIndexOneHilbert.E2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_id_ne_zero",
+        "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [Nontrivial X], UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius (ContinuousLinearMap.id ℝ X) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.E2",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_hypotheses_E2",
+        "statement": "CompleteSpace UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ 2 ≤ Module.rank ℝ UniformlyConvexSpacesSecondIndexOneHilbert.E2 ∧ UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex UniformlyConvexSpacesSecondIndexOneHilbert.E2 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.IsState"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.isState_real_one",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.IsState 1 (ContinuousLinearMap.id ℝ ℝ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_of_inner",
+        "statement": "∀ (E : Type u_1) [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E], UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct E"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.not_uniformlySmooth_linf",
+        "statement": "¬UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth (Fin 2 → ℝ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_nonvacuous",
+        "statement": "∃ (X : Type) (x : NormedAddCommGroup X) (x_1 : NormedSpace ℝ X) (_ : CompleteSpace X) (_ : UniformConvexSpace X) (_ : 2 ≤ Module.rank ℝ X) (_ : UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.Smooth"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.not_smooth_linf",
+        "statement": "¬UniformlyConvexSpacesSecondIndexOneHilbert.Smooth (Fin 2 → ℝ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_real_ne_zero",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex ℝ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_real",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex ℝ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_complex",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct ℂ"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmoothModulus"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth.modulus",
+        "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X], UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X → UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmoothModulus X"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_nonvacuous",
+        "statement": "∃ (X : Type) (x : NormedAddCommGroup X) (x_1 : NormedSpace ℝ X) (_ : CompleteSpace X) (_ : UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X) (_ : 2 ≤ Module.rank ℝ X) (_ : UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_complex'",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex ℂ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.E2"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_E2",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct UniformlyConvexSpacesSecondIndexOneHilbert.E2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_eq_infDist_real",
+        "statement": "∀ (T : ℝ →L[ℝ] ℝ), UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T = Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian ℝ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+          "UniformlyConvexSpacesSecondIndexOneHilbert.E2"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_E2",
+        "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex UniformlyConvexSpacesSecondIndexOneHilbert.E2 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.not_normFromInnerProduct_linf",
+        "statement": "¬UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (Fin 2 → ℝ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian"
+        ],
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.id_notMem_skewHermitian_complex",
+        "statement": "ContinuousLinearMap.id ℝ ℂ ∉ UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian ℂ"
+      }
+    ],
+    "bridges": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "from": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.claimC"
+        ],
+        "kind": "iff",
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimC",
+        "to": [
+          "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlyConvex_smooth_isometry_skew_mem_zeroNumericalRadiusSet"
+        ]
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "from": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.claimD"
+        ],
+        "kind": "iff",
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimD",
+        "to": [
+          "UniformlyConvexSpacesSecondIndexOneHilbertBlind.lInfTwo_counterexample"
+        ]
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "from": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.claimB"
+        ],
+        "kind": "iff",
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimB",
+        "to": [
+          "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlySmooth_secondNumericalIndex_eq_one_hilbert"
+        ]
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "from": [
+          "UniformlyConvexSpacesSecondIndexOneHilbert.claimA"
+        ],
+        "kind": "iff",
+        "name": "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimA",
+        "to": [
+          "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlyConvex_secondNumericalIndex_eq_one_hilbert"
+        ]
+      }
+    ],
+    "packet_sha256": "8d93581cf98b53b40e25f6bd0e851aa583458be0b320b461cd08c402e6712a3c"
+  },
+  "target": "UniformlyConvexSpacesSecondIndexOneHilbert",
+  "spec_file": "UniformlyConvexSpacesSecondIndexOneHilbert/Spec.lean",
+  "blind_spec_file": "UniformlyConvexSpacesSecondIndexOneHilbert/SpecBlind.lean",
+  "sanity_file": "UniformlyConvexSpacesSecondIndexOneHilbert/Sanity.lean",
+  "source_doc": "/work/in/pod/lean/sources/theorem.md",
+  "source_files": 25,
+  "sources_sha256": "23e4b6bd825265804d3ca4373551dcdb8cc660f8370241d21f496248cea695c2",
+  "per_file_sha256": {
+    "UniformlyConvexSpacesSecondIndexOneHilbert.lean": "1902fa5dd306947e85daaf57cbc0b1b11d6ae892ed1d90a5622caa7bd4809301",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Basic.lean": "c6325c49e1bca46c3d540a3593ee215009d65a055db460052373b039a8dfeb32",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Bessel.lean": "04155986869d1c58025fe4e4dff314dea73ea6544d1dca75750b8e1ac66a33f1",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimA.lean": "cbefca5dcf169eff2c8335c8d1cf8c42473c93363ae3b0c1db8765fcdd4021ba",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimB.lean": "c8639d1b2f0e59228f0e556e1871958038bad8215c0453d62e39c8bfb7734dd0",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimC.lean": "c3037154f81e718f1a6c2362cea311925a8604797dc9c4f46da62f0cfa63d940",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimD.lean": "a1d37dce13a510e690aa5b70a930209b2bf9c7dae87426cdbb8bbac98964ca0b",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Defs.lean": "92eb5075e7f37f3048aa120288acb263042d1f9b36a940dcca27453f8ffb3814",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/DualIndex.lean": "9002ca3bdc299562b1a9bd391e7d08b2e2a558a47d5619ca4df2fbe28742298a",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Ekeland.lean": "f44776e27b51cec71534913cc0e83a81f656ff96341f53350de8d1e0b07b5351",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Hilbert.lean": "b70d9ca8c59abc92b5e0a9ce2ac306d5dcd1686612e3f6f0a51ac1fe17035d52",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Iso.lean": "66a164b1d5f52defe8177edd49ee21e93bed50ee9196216932437a0171dce700",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Main.lean": "16bcdef0ccd4721de0adae931494ed1a544723bfd6d18985ca14356619efe089",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/MilmanPettis.lean": "d587b8322b38193475151118d0a9f120ad8f86b7e7b08ff86b0f516a11a3eb3f",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Orbit.lean": "2c6791ec9f15bc3d63957622a14a65ccfe2e6681f32d9723f1e37e9dbc7bbb47",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ReadingCalls.lean": "0ff3a82d8f209991dff6ec1feea2b52cfd2bc85637ce0663eed56c07d2aefa24",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Reformulations.lean": "d5187eb3a5d072334870cd710218e85e5e8f210e9238a9ad12b584188381c5f6",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Sanity.lean": "8a304403fd17eecd73d6db2aa78c8e571c4cc8a9a1a58f065bc98b6e20db773f",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Spec.lean": "81d34d9969a775ba27bc33756048f7658a73a37147654d5e63375d22b42850f3",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/SpecBlind.lean": "a5e412a58fcc6266faed1e16c55766f1184d8205bd59566f4ac9f824bebabaf5",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/SpecEquiv.lean": "bd18c943bafb52d273f782fea9b1837b47021ab4c953a52b2b92decf509f6c64",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Support.lean": "9f33bc58837a439e2abc31e8cacb1607e8026b0d45a79fecf323da56213f0bc9",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/UCTools.lean": "80b53f546d71bb0c576f535ea5f80e4313b52888c7a1b714868b8a6f06eed0d7",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/USDual.lean": "e2569320bb48e8677cf4c125a9e911064e0a00aa18521061b5a2f8f351d85f8d",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Verify.lean": "0cef26842d22f82a813171db1ab2beeb21bd92b1960f4d88c493350030fc9435"
+  },
+  "inputs_sha256": {
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Verify.lean": "0cef26842d22f82a813171db1ab2beeb21bd92b1960f4d88c493350030fc9435",
+    "UniformlyConvexSpacesSecondIndexOneHilbert.lean": "1902fa5dd306947e85daaf57cbc0b1b11d6ae892ed1d90a5622caa7bd4809301",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Basic.lean": "c6325c49e1bca46c3d540a3593ee215009d65a055db460052373b039a8dfeb32",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Bessel.lean": "04155986869d1c58025fe4e4dff314dea73ea6544d1dca75750b8e1ac66a33f1",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimA.lean": "cbefca5dcf169eff2c8335c8d1cf8c42473c93363ae3b0c1db8765fcdd4021ba",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimB.lean": "c8639d1b2f0e59228f0e556e1871958038bad8215c0453d62e39c8bfb7734dd0",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimC.lean": "c3037154f81e718f1a6c2362cea311925a8604797dc9c4f46da62f0cfa63d940",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimD.lean": "a1d37dce13a510e690aa5b70a930209b2bf9c7dae87426cdbb8bbac98964ca0b",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Defs.lean": "92eb5075e7f37f3048aa120288acb263042d1f9b36a940dcca27453f8ffb3814",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/DualIndex.lean": "9002ca3bdc299562b1a9bd391e7d08b2e2a558a47d5619ca4df2fbe28742298a",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Ekeland.lean": "f44776e27b51cec71534913cc0e83a81f656ff96341f53350de8d1e0b07b5351",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Hilbert.lean": "b70d9ca8c59abc92b5e0a9ce2ac306d5dcd1686612e3f6f0a51ac1fe17035d52",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Iso.lean": "66a164b1d5f52defe8177edd49ee21e93bed50ee9196216932437a0171dce700",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Main.lean": "16bcdef0ccd4721de0adae931494ed1a544723bfd6d18985ca14356619efe089",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/MilmanPettis.lean": "d587b8322b38193475151118d0a9f120ad8f86b7e7b08ff86b0f516a11a3eb3f",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Orbit.lean": "2c6791ec9f15bc3d63957622a14a65ccfe2e6681f32d9723f1e37e9dbc7bbb47",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ReadingCalls.lean": "0ff3a82d8f209991dff6ec1feea2b52cfd2bc85637ce0663eed56c07d2aefa24",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Reformulations.lean": "d5187eb3a5d072334870cd710218e85e5e8f210e9238a9ad12b584188381c5f6",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Sanity.lean": "8a304403fd17eecd73d6db2aa78c8e571c4cc8a9a1a58f065bc98b6e20db773f",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Support.lean": "9f33bc58837a439e2abc31e8cacb1607e8026b0d45a79fecf323da56213f0bc9",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/UCTools.lean": "80b53f546d71bb0c576f535ea5f80e4313b52888c7a1b714868b8a6f06eed0d7",
+    "UniformlyConvexSpacesSecondIndexOneHilbert/USDual.lean": "e2569320bb48e8677cf4c125a9e911064e0a00aa18521061b5a2f8f351d85f8d",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b2a989e2d3e7b084b8f2c995e35357f54a723dd293fa4007d1a0497980445106"
+  },
+  "per_file_code_signatures": {
+    "UniformlyConvexSpacesSecondIndexOneHilbert.lean": {
+      "code_sha256": "b0e5d0ebcd16dc8d479ff261543bfd91cc463004875cc8473f53ccb244f2ed73",
+      "code_lines": 21,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Basic.lean": {
+      "code_sha256": "7ca078b0a25bc70f1431a1aea256c3e35d5c11728627f0ba5a66bb79cf7be4f5",
+      "code_lines": 124,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Bessel.lean": {
+      "code_sha256": "85d8f20ab190bd8e0befe04bedcb965d068690417babed63922459c7b6bef5e7",
+      "code_lines": 345,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "mod_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "mod_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          322,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimA.lean": {
+      "code_sha256": "5e60a75b2f7873eed34d8e69d378d79974605553a3eb9dfc8d5ca55e48f4b1d8",
+      "code_lines": 165,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "mod_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "mod_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimB.lean": {
+      "code_sha256": "748009408e2c908e901869484cf55768726b4c714ebf88e2aa476241cb426620",
+      "code_lines": 136,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimC.lean": {
+      "code_sha256": "ec0071baf3170140244f93e0a4820d62916b4300ce4d9a33328f88dbcd358660",
+      "code_lines": 350,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "mod_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimD.lean": {
+      "code_sha256": "cc33d50a1ef61d2585171d00a80d6791faff1ce2a4fdfdec77339b012e8ffafe",
+      "code_lines": 116,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Defs.lean": {
+      "code_sha256": "6633515766f9680b6a86a953077b842b484ab2f6ffe02d90888be1e11088f87f",
+      "code_lines": 29,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/DualIndex.lean": {
+      "code_sha256": "e3af6aedd70bf25eb99f1d1307cf3ddbc2822de79d1b8263a9ab6903632b013d",
+      "code_lines": 104,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Ekeland.lean": {
+      "code_sha256": "caafb344bbbcdcbb1a24b539b7e484ee60fa6f3318ba6efd8177f17d0af6b43a",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Hilbert.lean": {
+      "code_sha256": "5c4970d829aa634a6fd85cf393aea1aab7f214b43c63e9f674d581b8cd17c4f7",
+      "code_lines": 105,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Iso.lean": {
+      "code_sha256": "b25e36c45ad5cc24813c44070c5d2a05f0221d5bb13c7986d88b8bc6ab29de3d",
+      "code_lines": 174,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Main.lean": {
+      "code_sha256": "2fe994ffadf3e8a610d765f79b1b623b80da904ba4cd4c85d05145e5dfda5dc8",
+      "code_lines": 27,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/MilmanPettis.lean": {
+      "code_sha256": "3c04f8e57253abe8d43362fd5d58545ef9e348781f0cf9ea86442954223a8f96",
+      "code_lines": 158,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Orbit.lean": {
+      "code_sha256": "40b5de3a1f8943c8ec1144f1a5bb789b88f45c81f408f399610e8b97db27d13d",
+      "code_lines": 173,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/ReadingCalls.lean": {
+      "code_sha256": "4c261f9c85321b1ad78047db0d7d780315a898dc5d73c86ab13cba60027c9b8d",
+      "code_lines": 114,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "mod_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Reformulations.lean": {
+      "code_sha256": "e12c42d2586ec927aca66a594098953c286f8d825da93ff1f998bea859a33947",
+      "code_lines": 92,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Sanity.lean": {
+      "code_sha256": "2e1979467c7b8a468a8dda993c66cb15474eea410f80a86ab6c7aa37b8f92ad1",
+      "code_lines": 257,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "mod_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "mod_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Spec.lean": {
+      "code_sha256": "a6a054a00288cf2a5a6104fda72c0eb3242ac4d2febf73c771b11ebecac9cf10",
+      "code_lines": 40,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/SpecBlind.lean": {
+      "code_sha256": "9633b90fe9128e9e1698acd2745452fbf57640858832dbd3da6131ad6307d2e5",
+      "code_lines": 91,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/SpecEquiv.lean": {
+      "code_sha256": "bead22f1472922888524a6ef838b9c316e8fddcd2d586c41abdb685c1dec8ee7",
+      "code_lines": 238,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Support.lean": {
+      "code_sha256": "a2267de152e4ff53c0fe9db44c1236225d461a5cde137835a204e61b8244f4a6",
+      "code_lines": 174,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/UCTools.lean": {
+      "code_sha256": "b4f979a7f46352e345ac6295e39588ca8b364172454b120231240d916386633a",
+      "code_lines": 60,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/USDual.lean": {
+      "code_sha256": "7e0cf1208db120606d1ebcf387eafd2a1558380edad7c6619256cabaa9670360",
+      "code_lines": 69,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UniformlyConvexSpacesSecondIndexOneHilbert/Verify.lean": {
+      "code_sha256": "7ca098d22ba01abf976b63d825cb34f95d82655626ea6c6c6dca27facece777a",
+      "code_lines": 234,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          198,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b2a989e2d3e7b084b8f2c995e35357f54a723dd293fa4007d1a0497980445106",
+    "lakefile.toml": "a1679f0e9fbf3323ccbd70a4f82f890e9588dd7e3dbbe01cf43d7661b3a90c7e"
+  },
+  "allow_native_decide": false,
+  "fidelity_mode": true,
+  "fidelity_graded": true,
+  "audit": {
+    "ok": true,
+    "file": "audit.md"
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Spec.lean",
+    "theorems": [
+      "UniformlyConvexSpacesSecondIndexOneHilbert.isState_real_one",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_zero",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_neg_one",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_isState_rescaled",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_real",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_real_id",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_mulI",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_id_ne_zero",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_mulI_ne_norm",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian_real",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.mulI_mem_skewHermitian'",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.id_notMem_skewHermitian_complex",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_real",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_real_ne_zero",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex_complex'",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius_eq_infDist_real",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_real",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_of_inner",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_complex",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_normFromInnerProduct_sup",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_punit",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_punit_ne_one",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth.modulus",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.smooth_of_inner",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.uniformlySmooth_of_inner",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex_E2",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_hypotheses_E2",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_hypotheses_E2",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_nonvacuous",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimC_hypotheses_E2",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimA_nonvacuous",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.claimB_nonvacuous",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.normFromInnerProduct_E2",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_smooth_linf",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_uniformlySmooth_linf",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.not_normFromInnerProduct_linf"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 22,
+    "negative_tests": 11,
+    "errors": []
+  },
+  "blind_spec": {
+    "ok": true,
+    "blind_spec": "SpecBlind.lean",
+    "spec_equiv": "SpecEquiv.lean",
+    "blind_theorems": [
+      "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlyConvex_secondNumericalIndex_eq_one_hilbert",
+      "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlySmooth_secondNumericalIndex_eq_one_hilbert",
+      "UniformlyConvexSpacesSecondIndexOneHilbertBlind.uniformlyConvex_smooth_isometry_skew_mem_zeroNumericalRadiusSet",
+      "UniformlyConvexSpacesSecondIndexOneHilbertBlind.lInfTwo_counterexample"
+    ],
+    "equiv_theorems": [
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.mem_states_iff",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.blind_numericalRadius_eq",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.blind_zeroSet_eq",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.blind_secondNumericalIndex_eq",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.numericalRadius_smul",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.numericalRadius_nonneg'",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.blind_numericalIndex_eq",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.smooth_iff_blind",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.uniformlySmooth_iff_blind",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.skewHermitian_eq_of_numericalIndex_eq_one",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimA",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimB",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimC",
+      "UniformlyConvexSpacesSecondIndexOneHilbert.SpecEquiv.equiv_claimD"
+    ],
+    "errors": []
+  }
+}

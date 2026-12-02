@@ -1,0 +1,125 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.IsState",
+      "type": "{X : Type u} → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → X → StrongDual ℝ X → Prop",
+      "value": "fun {X : Type u} [NormedAddCommGroup X] [NormedSpace ℝ X] (x : X) (f : StrongDual ℝ X) => ‖x‖ = 1 ∧ ‖f‖ = 1 ∧ f x = 1",
+      "value_typed": "fun {X : Type u} [NormedAddCommGroup X] [NormedSpace ℝ X] (x : X) (f : StrongDual ℝ X) =>\n  ‖x‖ = 1 ∧ ‖f‖ = 1 ∧ (f : X → ℝ) x = 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct.eq_1",
+          "statement": "∀ (X : Type u_1) [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X], UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X = ∃ (B : LinearMap.BilinForm ℝ X), (∀ (x y : X), ((B : X → X →ₗ[ℝ] ℝ) x : X → ℝ) y = ((B : X → X →ₗ[ℝ] ℝ) y : X → ℝ) x) ∧ ∀ (x : X), ‖x‖ ^ 2 = ((B : X → X →ₗ[ℝ] ℝ) x : X → ℝ) x"
+        }
+      ],
+      "kind": "def",
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct",
+      "type": "(X : Type u_1) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → Prop",
+      "value": "fun (X : Type u_1) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  ∃ (B : LinearMap.BilinForm ℝ X), (∀ (x y : X), (B x) y = (B y) x) ∧ ∀ (x : X), ‖x‖ ^ 2 = (B x) x",
+      "value_typed": "fun (X : Type u_1) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  ∃ (B : LinearMap.BilinForm ℝ X),\n    (∀ (x y : X), ((B : X → X →ₗ[ℝ] ℝ) x : X → ℝ) y = ((B : X → X →ₗ[ℝ] ℝ) y : X → ℝ) x) ∧\n      ∀ (x : X), ‖x‖ ^ 2 = ((B : X → X →ₗ[ℝ] ℝ) x : X → ℝ) x"
+    },
+    {
+      "kind": "def",
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.Smooth",
+      "type": "(X : Type u_1) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → Prop",
+      "value": "fun (X : Type u_1) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  ∀ (x : X), ‖x‖ = 1 → ∃! f : StrongDual ℝ X, UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f"
+    },
+    {
+      "kind": "def",
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth",
+      "type": "(X : Type u_1) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → Prop",
+      "value": "fun (X : Type u_1) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  ∃ (D : X → StrongDual ℝ X), ∀ ε > 0, ∃ δ > 0, ∀ (x y : X), ‖x‖ = 1 → ‖y‖ ≤ δ → |‖x + y‖ - ‖x‖ - (D x) y| ≤ ε * ‖y‖",
+      "value_typed": "fun (X : Type u_1) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  ∃ (D : X → StrongDual ℝ X),\n    ∀ ε > 0, ∃ δ > 0, ∀ (x y : X), ‖x‖ = 1 → ‖y‖ ≤ δ → |‖x + y‖ - ‖x‖ - (D x : X → ℝ) y| ≤ ε * ‖y‖"
+    },
+    {
+      "kind": "def",
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex",
+      "type": "(X : Type u_1) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → ℝ",
+      "value": "fun (X : Type u_1) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  sInf {r : ℝ | ∃ (T : X →L[ℝ] X), ‖T‖ = 1 ∧ r = UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T}"
+    },
+    {
+      "kind": "def",
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+      "type": "{X : Type u} → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → (X →L[ℝ] X) → ℝ",
+      "value": "fun {X : Type u} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  sSup {r : ℝ | ∃ (x : X) (f : StrongDual ℝ X), UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f ∧ r = |f (T x)|}",
+      "value_typed": "fun {X : Type u} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  sSup\n    {r : ℝ |\n      ∃ (x : X) (f : StrongDual ℝ X),\n        UniformlyConvexSpacesSecondIndexOneHilbert.IsState x f ∧ r = |(f : X → ℝ) ((T : X → X) x)|}"
+    },
+    {
+      "equations": [
+        {
+          "name": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex.eq_1",
+          "statement": "∀ (X : Type u_1) [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X], UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = sInf {r : ℝ | ∃ T ∉ UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X, r = UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T / Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)}"
+        }
+      ],
+      "kind": "def",
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+      "type": "(X : Type u_1) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → ℝ",
+      "value": "fun (X : Type u_1) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  sInf\n    {r : ℝ |\n      ∃ T ∉ UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X,\n        r =\n          UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T /\n            Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)}"
+    },
+    {
+      "kind": "def",
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian",
+      "type": "(X : Type u_1) → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → Set (X →L[ℝ] X)",
+      "value": "fun (X : Type u_1) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  {S : X →L[ℝ] X | UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius S = 0}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "ourotrix-fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "UniformlyConvexSpacesSecondIndexOneHilbert.Spec",
+  "theorems": [
+    {
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimA",
+      "statement": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [CompleteSpace X] [UniformConvexSpace X], 2 ≤ Module.rank ℝ X → UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = 1 → UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "statement_sha256": "f6e58f672957c4ba5d05e84645526bb507798ca9dd188cd1647e4c34a6cb7108"
+    },
+    {
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimB",
+      "statement": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [CompleteSpace X], UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth X → 2 ≤ Module.rank ℝ X → UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex X = 1 → UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct X",
+      "statement_sha256": "ca48deefe592580058fab5b27c089d2661581f9ebd71f34ec2afd9e336b19618"
+    },
+    {
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimC",
+      "statement": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [CompleteSpace X] [UniformConvexSpace X], UniformlyConvexSpacesSecondIndexOneHilbert.Smooth X → ∀ (g : X ≃ₗᵢ[ℝ] X), (∀ T ∈ {3 • ContinuousLinearMap.id ℝ X + (↑↑g - ↑↑g.symm), 3 • ContinuousLinearMap.id ℝ X + (↑↑g.symm - ↑↑g)}, UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T = Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)) → ↑↑g - ↑↑g.symm ∈ UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X",
+      "statement_sha256": "e63ec157deb5d0f8cd32031c3a2ccf11d20e892556ee1e87c389b01302e5f97d",
+      "statement_typed": "∀ {X : Type u} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [CompleteSpace X] [UniformConvexSpace X], UniformlyConvexSpacesSecondIndexOneHilbert.Smooth X → ∀ (g : X ≃ₗᵢ[ℝ] X), (∀ T ∈ {3 • ContinuousLinearMap.id ℝ X + ((↑(↑g : X ≃L[ℝ] X) : X →L[ℝ] X) - (↑(↑g.symm : X ≃L[ℝ] X) : X →L[ℝ] X)), 3 • ContinuousLinearMap.id ℝ X + ((↑(↑g.symm : X ≃L[ℝ] X) : X →L[ℝ] X) - (↑(↑g : X ≃L[ℝ] X) : X →L[ℝ] X))}, UniformlyConvexSpacesSecondIndexOneHilbert.numericalRadius T = Metric.infDist T (UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X)) → (↑(↑g : X ≃L[ℝ] X) : X →L[ℝ] X) - (↑(↑g.symm : X ≃L[ℝ] X) : X →L[ℝ] X) ∈ UniformlyConvexSpacesSecondIndexOneHilbert.skewHermitian X"
+    },
+    {
+      "name": "UniformlyConvexSpacesSecondIndexOneHilbert.claimD",
+      "statement": "UniformlyConvexSpacesSecondIndexOneHilbert.numericalIndex (Fin 2 → ℝ) = 1 ∧ UniformlyConvexSpacesSecondIndexOneHilbert.secondNumericalIndex (Fin 2 → ℝ) = 1 ∧ ¬UniformlyConvexSpacesSecondIndexOneHilbert.NormFromInnerProduct (Fin 2 → ℝ)",
+      "statement_sha256": "52a67be790340986ffb411efeda67bd478192d86a91c03ebfe374dfb16bb63c6"
+    }
+  ]
+}
