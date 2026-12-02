@@ -18,12 +18,12 @@ sources:
   - title: "Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
+    id: "https://doi.org/10.5281/zenodo.24749283"
     type: paper
-    location: "https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
+    location: "https://doi.org/10.5281/zenodo.24749283"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert."
 
 related_formalizations: []
 
