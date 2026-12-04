@@ -24,6 +24,29 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert."
+  - title: "On a second numerical index for Banach spaces"
+    authors:
+      - "S. K. Kim"
+      - "H. J. Lee"
+      - "M. Martín"
+      - "J. Merí"
+    id: "https://arxiv.org/abs/1604.06198"
+    type: paper
+    location: "arXiv:1604.06198v1 (2016)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). definitions of v, Z(X), n(X), n'(X) (pp. 1-2, including n'=n when Z={0}); Example 2.2 (n(l_inf^2) = 1, n(l_p^2) > 0); Theorem 3.3 (n'(H) = 1); Example 5.11 (dimension two); Corollary 6.4. Published/alternate record: https://doi.org/10.1017/prm.2018.75."
+  - title: "Finite-dimensional Banach spaces with numerical index zero"
+    authors:
+      - "Miguel Martín"
+      - "Javier Merí"
+      - "Ángel Rodríguez-Palacios"
+    id: "https://doi.org/10.1512/iumj.2004.53.2447"
+    type: paper
+    location: "Indiana Univ. Math. J. 53 (2004), no. 5, 1279-1289"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). finite-dimensional spaces with n(X) = 0 and Corollary 2.7 (dim Z(X) <= d(d-1)/2 with equality exactly for Euclidean spaces)."
 
 related_formalizations: []
 
