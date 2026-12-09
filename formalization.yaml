@@ -90,3 +90,5 @@ alignment:
       informal: "(C) If `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then `g - g⁻¹ ∈ Z(X)`."
     - name: "claimD"
       informal: "(D) `ℓ∞²` (`Fin 2 → ℝ`, sup norm) has `n = n' = 1`; its norm is not from an inner product."
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to S. K. Kim, and Miguel Martín and cited authors in sources."
