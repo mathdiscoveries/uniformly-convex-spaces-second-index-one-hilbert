@@ -1,0 +1,439 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "README.md",
+      "source_sha256": "5b92f0eb3ddeacf85439b1f570fc4f29dd433272c99a49466a23ab300413bf90",
+      "source_lines": 24,
+      "reader_sha256": "6f3304e221bfa9ba38383d3dcb363ad753399cbc6485af2b55f9218dd96a30ac",
+      "reader_lines": 26,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "UniformlyConvexSpacesSecondIndexOneHilbert/ClaimC.lean",
+      "source_sha256": "3d979363441ec42302aa4279836c970e8b5d4142e84e2bf2891ac65eb5ca4c0a",
+      "source_lines": 421,
+      "reader_sha256": "3d979363441ec42302aa4279836c970e8b5d4142e84e2bf2891ac65eb5ca4c0a",
+      "reader_lines": 421,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c3037154f81e718f1a6c2362cea311925a8604797dc9c4f46da62f0cfa63d940",
+      "dossier_code_sha256": "ec0071baf3170140244f93e0a4820d62916b4300ce4d9a33328f88dbcd358660",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "mod_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "UniformlyConvexSpacesSecondIndexOneHilbert/Defs.lean",
+      "source_sha256": "315fb39648b5b33d78cef6fd715cf4704a6a10d55d898f9650269bf10fcec672",
+      "source_lines": 51,
+      "reader_sha256": "315fb39648b5b33d78cef6fd715cf4704a6a10d55d898f9650269bf10fcec672",
+      "reader_lines": 51,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "92eb5075e7f37f3048aa120288acb263042d1f9b36a940dcca27453f8ffb3814",
+      "dossier_code_sha256": "6633515766f9680b6a86a953077b842b484ab2f6ffe02d90888be1e11088f87f",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "UniformlyConvexSpacesSecondIndexOneHilbert/Main.lean",
+      "source_sha256": "719da375449ee9ed3eaa61f1d9ad3e742b3028acac29b26e6d2e53f387d65b96",
+      "source_lines": 49,
+      "reader_sha256": "719da375449ee9ed3eaa61f1d9ad3e742b3028acac29b26e6d2e53f387d65b96",
+      "reader_lines": 49,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "16bcdef0ccd4721de0adae931494ed1a544723bfd6d18985ca14356619efe089",
+      "dossier_code_sha256": "2fe994ffadf3e8a610d765f79b1b623b80da904ba4cd4c85d05145e5dfda5dc8",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "UniformlyConvexSpacesSecondIndexOneHilbert/Sanity.lean",
+      "source_sha256": "6142eb3cf94bf0158ed54551ce46d28a75e81aff9c06030cfb3d4f98452f39db",
+      "source_lines": 365,
+      "reader_sha256": "6142eb3cf94bf0158ed54551ce46d28a75e81aff9c06030cfb3d4f98452f39db",
+      "reader_lines": 365,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "8a304403fd17eecd73d6db2aa78c8e571c4cc8a9a1a58f065bc98b6e20db773f",
+      "dossier_code_sha256": "2e1979467c7b8a468a8dda993c66cb15474eea410f80a86ab6c7aa37b8f92ad1",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "mod_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "mod_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "UniformlyConvexSpacesSecondIndexOneHilbert/Verify.lean",
+      "source_sha256": "abf5bbdb8d22b3d2b35b9955bf527a0de9cc6ff94fa42da72671144031deb1f4",
+      "source_lines": 251,
+      "reader_sha256": "abf5bbdb8d22b3d2b35b9955bf527a0de9cc6ff94fa42da72671144031deb1f4",
+      "reader_lines": 251,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "6bf8fc441afc6cf71a2efe90a0d0a206b6fd8db0f9da80e85ef5266bc4327f6b",
+      "dossier_code_sha256": "7ca098d22ba01abf976b63d825cb34f95d82655626ea6c6c6dca27facece777a",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          198,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "UniformlyConvexSpacesSecondIndexOneHilbert/fidelity-packet.json",
+      "source_sha256": "6dd19a7d63db195c53e4117e75a49574ab48157821b93b561dce1c70016727f1",
+      "source_lines": 125,
+      "reader_sha256": "667b90fb48ad36483c0aa48aadcc2efa6676f380b550c98debe6d752f753eadc",
+      "reader_lines": 124,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "UniformlyConvexSpacesSecondIndexOneHilbert/fidelity.json",
+      "source_sha256": "7f5f04af632f2b07c90e830407f0f626fc6a1dd95bf893e97d18f68fd3f2ec6a",
+      "source_lines": 197,
+      "reader_sha256": "08dfe62bc9483cede18d5502f40ed187a1038e8bfd0e811d4f00ee406c0b1277",
+      "reader_lines": 153,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "UniformlyConvexSpacesSecondIndexOneHilbert/receipt.json",
+      "source_sha256": "eee79e71a5638a36b79b5514cef080f7c2b2b0aa7b6f2a83ebe556623742667d",
+      "source_lines": 2927,
+      "reader_sha256": "ba89bb2fca401771719e5c6c1f218608ea5b5461260e5bcb4dea5d2f7979086c",
+      "reader_lines": 2306,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "e0f2396c24a47d7770874ea8eea97487c2214ef2b0108f43e25a1b4ab77a0a20",
+      "source_lines": 101,
+      "reader_sha256": "2ef7793c404d6a1d11866fc11a67efb159483cd42d5ff4b96b5213b7aa63794f",
+      "reader_lines": 96,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "b2a989e2d3e7b084b8f2c995e35357f54a723dd293fa4007d1a0497980445106",
+      "source_lines": 117,
+      "reader_sha256": "5d85aeda5f2209d2debc584e800a5861c3df2d1686570381ccc8b5ad57dab647",
+      "reader_lines": 117,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

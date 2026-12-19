@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert"
-  description: "Every uniformly convex real Banach space X with dim X >= 2 and second numerical index n'(X) = 1 is Hilbert, without assuming smoothness or n(X) = 0. Here n'(X) = 1 means every bounded operator T satisfies v(T) = dist(T, Z(X)) for Z(X) = {S : v(S) = 0}. By reflexivity and duality, every uniformly smooth real Banach space with dim X >= 2 and n'(X) = 1 is also Hilbert. For uniformly convex smooth X, any surjective linear isometry g satisfying the n'(X) = 1 equality at 3I +/- (g - g^{-1}) has g - g^{-1} in Z(X). Uniform convexity cannot be deleted without adding n(X) = 0: l_infinity^2 has n = n' = 1 and is not Hilbert. This settles Problem 10.5 of Kim, Lee, Martín and Merí for uniformly convex and uniformly smooth real Banach spaces of dimension >= 2; the general case stays open. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page and archive: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
+  description: "Every uniformly convex real Banach space X with dim X >= 2 and second numerical index n'(X) = 1 is Hilbert, without assuming smoothness or n(X) = 0. Here n'(X) = 1 means every bounded operator T satisfies v(T) = dist(T, Z(X)) for Z(X) = {S : v(S) = 0}. By reflexivity and duality, every uniformly smooth real Banach space with dim X >= 2 and n'(X) = 1 is also Hilbert. For any uniformly convex, smooth real Banach space X, any surjective linear isometry g satisfying the n'(X) = 1 equality at 3I +/- (g - g^{-1}) has g - g^{-1} in Z(X). Uniform convexity cannot be deleted without adding n(X) = 0: l_infinity^2 has n = n' = 1 and is not Hilbert. This settles Problem 10.5 of Kim, Lee, Martín and Merí for uniformly convex and uniformly smooth real Banach spaces of dimension >= 2; the general case stays open. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page and archive: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -18,12 +18,12 @@ sources:
   - title: "Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert"
     authors:
       - "Tyler B. Hughes"
-    id: "https://doi.org/10.5281/zenodo.24749283"
+    id: "https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
     type: paper
-    location: "https://doi.org/10.5281/zenodo.24749283"
+    location: "https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert."
+    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "On a second numerical index for Banach spaces"
     authors:
       - "S. K. Kim"
@@ -48,10 +48,13 @@ sources:
     author_endorsement: not-contacted
     note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). finite-dimensional spaces with n(X) = 0 and Corollary 2.7 (dim Z(X) <= d(d-1)/2 with equality exactly for Euclidean spaces)."
 
-related_formalizations: []
+related_formalizations:
+  - id: "https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
+    relationship: adapts
+    note: "Predecessor finite-dimensional KLMM Problem 10.5 Lean 4 library (klmm105-lean, revision 0590afe; companion archive at https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one and https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one). Basic.lean and Reformulations.lean reuse basic state, numerical-radius, and n'(X) = 1 equivalence proofs with namespace renaming, and Iso.lean adapts Isometry.lean by generalizing [FiniteDimensional R X] to [CompleteSpace X]."
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only)."
+  scope: "Lean 4 + Mathlib formalization: Solution.lean and the UniformlyConvexSpacesSecondIndexOneHilbert implementation library prove all 4 compared theorems with zero sorry, zero native_decide, and standard axioms (propext, Quot.sound, Classical.choice) only; Challenge.lean carries 4 intentional Palomar Comparator specification sorry placeholders."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -61,23 +64,22 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "AI systems for mathematical discovery and Lean 4 formalization."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks) and local specification comparisons. Independent Palomar Comparator verification is pending submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
-
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: "None."
 
 review:
   status: agent-reviewed
   reviewers:
-    - "AI systems (automated review)"
-  notes: "Checked via UniformlyConvexSpacesSecondIndexOneHilbert/Verify.lean (zero sorry, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Locally checked via UniformlyConvexSpacesSecondIndexOneHilbert/Verify.lean (zero sorry in Solution.lean and the proof library, zero native_decide, standard axioms only; Challenge.lean holds the intentional Palomar Comparator sorry placeholders) and local specification-comparison checks recorded in UniformlyConvexSpacesSecondIndexOneHilbert/receipt.json. Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment mapped the 4 formal Lean theorem statements against their informal mathematical statements; the pinned UniformlyConvexSpacesSecondIndexOneHilbert/fidelity.json records the claim-mapping ledger, hypothesis-satisfiability witness references, and domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "UniformlyConvexSpacesSecondIndexOneHilbert"

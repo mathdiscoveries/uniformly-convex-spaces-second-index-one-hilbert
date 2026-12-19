@@ -9,8 +9,9 @@ public import UniformlyConvexSpacesSecondIndexOneHilbert
 
 set_option autoImplicit false
 
-/-! Axiom footprints of every public theorem in the library's import closure:
-first the four theorems of `Spec.lean`, then the rest. The kernel gate reads
+/-! Axiom footprints of the 231 explicitly queried public theorems in the library
+(excluding compiler-generated auxiliary theorems such as `*.eq_1` and instances):
+first the four theorems of `Challenge.lean`, then the rest. The kernel gate reads
 this output and requires only `propext`, `Classical.choice` and `Quot.sound`. -/
 
 #print axioms UniformlyConvexSpacesSecondIndexOneHilbert.claimA
@@ -210,7 +211,7 @@ this output and requires only `propext`, `Classical.choice` and `Quot.sound`. -/
 #print axioms UniformlyConvexSpacesSecondIndexOneHilbert.zero_mem_skewHermitian
 #print axioms UniformlyConvexSpacesSecondIndexOneHilbert.zpow_mem_isometries
 
-/-! Axiom footprints of the `Sanity` tests and non-vacuity witnesses. -/
+/-! Axiom footprints of the `Sanity` tests and hypothesis-satisfiability witnesses. -/
 
 #print axioms UniformlyConvexSpacesSecondIndexOneHilbert.UniformlySmooth.modulus
 #print axioms UniformlyConvexSpacesSecondIndexOneHilbert.claimA_hypotheses_E2

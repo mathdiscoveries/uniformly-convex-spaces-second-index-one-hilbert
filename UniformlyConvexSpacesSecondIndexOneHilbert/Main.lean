@@ -13,9 +13,9 @@ import UniformlyConvexSpacesSecondIndexOneHilbert.ClaimD
 
 set_option autoImplicit false
 
-/-! The four headline statements of `Spec.lean`, proved in pure-kernel Lean 4.
+/-! The four headline statements of `Challenge.lean`, proved in pure-kernel Lean 4.
 Only `Defs` is publicly imported so the elaborated signatures of `claimA`–`claimD` see the exact
-same Mathlib instance environment as `Spec.lean`. -/
+same Mathlib instance environment as `Challenge.lean`. -/
 
 public section
 

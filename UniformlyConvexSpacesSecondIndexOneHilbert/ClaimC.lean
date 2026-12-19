@@ -18,13 +18,16 @@ public import Mathlib.Analysis.Calculus.MeanValue
 smoothness is not used.
 
 For a unit `u` of `L(X)` whose integer powers are isometries put `A = u - u⁻¹`,
-`T = 3I + A`, `q = v(T)` and `M = q - 3`, so that `f (A x) ≤ M` for every state. If
-`v(T) = dist(T, Z(X))`, uniform convexity gives, for every `ε > 0`, some `S ∈ Z(X)` and a unit
-vector `x` with `‖(A - M - S) (u^k x)‖ ≤ ε` for every `k : ℤ` (`exists_orbit_near`). Bessel's
-expansion `e^{sA} = ∑ c_k(s) u^k` carries this to `‖(L - S) e^{sL} x‖ ≤ e^{4s} ε` for
-`L = A - M`, and Duhamel's formula with the isometries `e^{rS}` gives
-`‖e^{tL} x - e^{tS} x‖ ≤ t e^{4t} ε`. Hence `e^{tM} ≤ ‖e^{tA}‖` for every `t ≥ 0`, which forces
-`M ≤ 0` by the linear growth bound of `Bessel.lean`. Both signs give `v(g - g⁻¹) = 0`. -/
+`T = 3I + A`, `q = v(T)` and `M = q - 3`, so that `f (A x) ≤ M` for every state. If there are no
+states (in particular, when `X` is the zero space), the statewise bound `f (A x) ≤ 0` is vacuous
+and `A ∈ Z(X)` is immediate. Otherwise, arguing by contradiction, suppose some state `(x₀, f₀)`
+satisfies `f₀ (A x₀) > 0`; then `M > 0`, and when `v(T) = dist(T, Z(X))`, uniform convexity gives
+for every `ε > 0` some `S ∈ Z(X)` and a unit vector `x` with `‖(A - M - S) (u^k x)‖ ≤ ε` for
+every `k : ℤ` (`exists_orbit_near`). Bessel's expansion `e^{sA} = ∑ c_k(s) u^k` carries this to
+`‖(L - S) e^{sL} x‖ ≤ e^{4s} ε` for `L = A - M`, and Duhamel's formula with the isometries `e^{rS}`
+gives `‖e^{tL} x - e^{tS} x‖ ≤ t e^{4t} ε`. Hence `e^{tM} ≤ ‖e^{tA}‖` for every `t ≥ 0`, which
+contradicts `M > 0` by the linear growth bound of `Bessel.lean`. Thus `M ≤ 0`, and applying both
+signs gives `v(g - g⁻¹) = 0`. -/
 
 public section
 

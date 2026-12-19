@@ -11,16 +11,16 @@ public import UniformlyConvexSpacesSecondIndexOneHilbert.Main
 public import Mathlib.Analysis.InnerProductSpace.Convex
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 
-/-! Tests of the Spec definitions, and a non-vacuity witness for each Spec theorem.
+/-! Tests of the Spec definitions, and a hypothesis-satisfiability witness for each Spec theorem.
 
 Definition tests on the real line, as in the finite-dimensional KLMM 10.5 library: `v(T) = |T 1|`,
 `Z(ℝ) = {0}`, `n(ℝ) = n'(ℝ) = 1`. Reading-call equivalences and planted mutants live in
 `ReadingCalls.lean`.
 
-Non-vacuity: the Euclidean plane `ℓ₂²` is complete, uniformly convex, smooth and uniformly
-smooth, has rank 2 and `n' = 1`, and `v(T) = dist(T, Z)` for every operator `T`, so it meets
-every hypothesis of claims A, B and C. `claimA_nonvacuous`, `claimB_nonvacuous` and
-`claimC_nonvacuous` are each claim's non-vacuity proposition (every binder, existentially).
+Hypothesis satisfiability: the Euclidean plane `ℓ₂²` is complete, uniformly convex, smooth and
+uniformly smooth, has rank 2 and `n' = 1`, and `v(T) = dist(T, Z)` for every operator `T`, so it
+meets every hypothesis of claims A, B and C. `claimA_nonvacuous`, `claimB_nonvacuous` and
+`claimC_nonvacuous` are each claim's hypothesis-satisfiability witness (every binder, existentially).
 Claim D has no hypotheses. -/
 
 public section
@@ -240,7 +240,7 @@ theorem uniformlySmooth_of_inner : UniformlySmooth H := by
 
 end Hilbert
 
-/-! ### Non-vacuity witnesses: the Euclidean plane -/
+/-! ### Hypothesis-satisfiability witnesses: the Euclidean plane -/
 
 /-- The Euclidean plane `ℓ₂²`. -/
 abbrev E2 : Type := EuclideanSpace ℝ (Fin 2)

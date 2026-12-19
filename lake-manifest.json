@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "uniformly_convex_spaces_second_index_one_hilbert",
+  "name": "UniformlyConvexSpacesSecondIndexOneHilbert",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

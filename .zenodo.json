@@ -6,7 +6,7 @@
     }
   ],
   "title": "Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert",
-  "description": "Lean 4 + Mathlib formalization (uniformly-convex-spaces-second-index-one-hilbert; zero sorry, zero native_decide, standard axioms only). AI-assisted proof and Lean 4 formalization. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert",
+  "description": "Lean 4 + Mathlib formalization (uniformly-convex-spaces-second-index-one-hilbert): Solution.lean and the UniformlyConvexSpacesSecondIndexOneHilbert implementation library prove all 4 compared theorems with zero sorry, zero native_decide, and standard axioms only (Challenge.lean carries 4 intentional Palomar specification sorry placeholders). AI-assisted proof and Lean 4 formalization. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -15,21 +15,16 @@
     "Lean 4",
     "formalized mathematics",
     "theorem proving",
-    "combinatorics"
+    "functional analysis"
   ],
   "related_identifiers": [
-    {
-      "identifier": "https://doi.org/10.5281/zenodo.24749283",
-      "relation": "isSupplementTo",
-      "resource_type": "publication-preprint"
-    },
     {
       "identifier": "https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert",
       "relation": "isSupplementTo",
       "resource_type": "other"
     },
     {
-      "identifier": "10.1512/iumj.2004.53.2447",
+      "identifier": "https://doi.org/10.1512/iumj.2004.53.2447",
       "relation": "references",
       "resource_type": "publication-article"
     }
