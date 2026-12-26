@@ -1,0 +1,206 @@
+{
+  "checks": [],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "besselBoundT1Lo": {
+      "auxiliary": false,
+      "key": "besselBoundT1Lo",
+      "note": "",
+      "ratio": null,
+      "raw": "15.541560327110636",
+      "tex": "15.54",
+      "word": null
+    },
+    "besselBoundT2Lo": {
+      "auxiliary": false,
+      "key": "besselBoundT2Lo",
+      "note": "",
+      "ratio": null,
+      "raw": "27.083120654221272",
+      "tex": "27.08",
+      "word": null
+    },
+    "besselBoundT4Lo": {
+      "auxiliary": false,
+      "key": "besselBoundT4Lo",
+      "note": "",
+      "ratio": null,
+      "raw": "50.166241308442544",
+      "tex": "50.16",
+      "word": null
+    },
+    "besselBoundT8Lo": {
+      "auxiliary": false,
+      "key": "besselBoundT8Lo",
+      "note": "",
+      "ratio": null,
+      "raw": "96.33248261688509",
+      "tex": "96.33",
+      "word": null
+    },
+    "besselSlopeUp": {
+      "auxiliary": false,
+      "key": "besselSlopeUp",
+      "note": "",
+      "ratio": null,
+      "raw": "11.54156032711391",
+      "tex": "11.5416",
+      "word": null
+    },
+    "besselSumT1Up": {
+      "auxiliary": false,
+      "key": "besselSumT1Up",
+      "note": "",
+      "ratio": null,
+      "raw": "2.4257702931970266",
+      "tex": "2.426",
+      "word": null
+    },
+    "besselSumT2Up": {
+      "auxiliary": false,
+      "key": "besselSumT2Up",
+      "note": "",
+      "ratio": null,
+      "raw": "3.083207091282498",
+      "tex": "3.084",
+      "word": null
+    },
+    "besselSumT4Up": {
+      "auxiliary": false,
+      "key": "besselSumT4Up",
+      "note": "",
+      "ratio": null,
+      "raw": "4.248672284292116",
+      "tex": "4.249",
+      "word": null
+    },
+    "besselSumT8Up": {
+      "auxiliary": false,
+      "key": "besselSumT8Up",
+      "note": "",
+      "ratio": null,
+      "raw": "5.550448359212306",
+      "tex": "5.551",
+      "word": null
+    },
+    "checkCount": {
+      "auxiliary": false,
+      "key": "checkCount",
+      "note": "",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "distFourNum": {
+      "auxiliary": false,
+      "key": "distFourNum",
+      "note": "",
+      "ratio": null,
+      "raw": "626",
+      "tex": "626",
+      "word": "six hundred twenty-six"
+    },
+    "distFourPower": {
+      "auxiliary": false,
+      "key": "distFourPower",
+      "note": "",
+      "ratio": null,
+      "raw": "313",
+      "tex": "313",
+      "word": "three hundred thirteen"
+    },
+    "distL4Down": {
+      "auxiliary": false,
+      "key": "distL4Down",
+      "note": "",
+      "ratio": null,
+      "raw": "4.2061",
+      "tex": "4.2061",
+      "word": null
+    },
+    "linfMatCount": {
+      "auxiliary": false,
+      "key": "linfMatCount",
+      "note": "",
+      "ratio": null,
+      "raw": "625",
+      "tex": "625",
+      "word": "six hundred twenty-five"
+    },
+    "paraLhs": {
+      "auxiliary": false,
+      "key": "paraLhs",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "paraRhs": {
+      "auxiliary": false,
+      "key": "paraRhs",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "ratioL4Up": {
+      "auxiliary": false,
+      "key": "ratioL4Up",
+      "note": "",
+      "ratio": null,
+      "raw": "0.8814",
+      "tex": "0.8814",
+      "word": null
+    },
+    "shiftL4Den": {
+      "auxiliary": false,
+      "key": "shiftL4Den",
+      "note": "",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "shiftL4Num": {
+      "auxiliary": false,
+      "key": "shiftL4Num",
+      "note": "",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "shiftL4Up": {
+      "auxiliary": false,
+      "key": "shiftL4Up",
+      "note": "",
+      "ratio": null,
+      "raw": "0.57",
+      "tex": "0.5700",
+      "word": null
+    },
+    "sosGridPairs": {
+      "auxiliary": false,
+      "key": "sosGridPairs",
+      "note": "",
+      "ratio": null,
+      "raw": "625",
+      "tex": "625",
+      "word": "six hundred twenty-five"
+    },
+    "vL4Up": {
+      "auxiliary": false,
+      "key": "vL4Up",
+      "note": "",
+      "ratio": null,
+      "raw": "3.70711",
+      "tex": "3.7072",
+      "word": null
+    }
+  }
+}
