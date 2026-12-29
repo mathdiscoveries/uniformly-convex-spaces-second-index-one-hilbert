@@ -47,6 +47,115 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). finite-dimensional spaces with n(X) = 0 and Corollary 2.7 (dim Z(X) <= d(d-1)/2 with equality exactly for Euclidean spaces)."
+  - title: "Convex-transitive characterizations of Hilbert spaces"
+    authors:
+      - "Jarno Talponen"
+    id: "arXiv:0705.2526"
+    type: paper
+    location: "https://arxiv.org/abs/0705.2526"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On an isomorphic Banach-Mazur rotation problem and maximal norms in Banach spaces"
+    authors:
+      - "S. J. Dilworth"
+      - "B. Randrianantoanina"
+    id: "arXiv:1310.7139"
+    type: paper
+    location: "https://arxiv.org/abs/1310.7139"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch. Published/alternate record: doi:10.1016/j.jfa.2014.11.021."
+  - title: "On various types of density of numerical radius attaining operators"
+    authors:
+      - "Sheldon Dantas"
+      - "Sun Kwang Kim"
+      - "Han Ju Lee"
+      - "Martin Mazzitelli"
+    id: "arXiv:2010.00280"
+    type: paper
+    location: "https://arxiv.org/abs/2010.00280"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On Mazur rotations problem and its multidimensional versions"
+    authors:
+      - "Félix Cabello Sánchez"
+      - "Valentin Ferenczi"
+      - "Beata Randrianantoanina"
+    id: "arXiv:2012.08344"
+    type: paper
+    location: "https://arxiv.org/abs/2012.08344"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference (2022) surfaced in bib, litsearch. Published/alternate record: doi:10.1007/s40863-021-00234-3."
+  - title: "Wheeling around Mazur rotations problem"
+    authors:
+      - "Félix Cabello Sánchez"
+    id: "arXiv:2109.01906"
+    type: paper
+    location: "https://arxiv.org/abs/2109.01906"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference (2023) surfaced in bib, litsearch. Published/alternate record: doi:10.1090/tran/8829."
+  - title: "Dynamics of the semigroup of contractive automorphisms of Banach spaces"
+    authors:
+      - "Félix Cabello Sánchez"
+      - "Javier Cabello Sánchez"
+    id: "arXiv:2209.04652"
+    type: paper
+    location: "https://arxiv.org/abs/2209.04652"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch. Published/alternate record: doi:10.1016/j.jmaa.2023.127233."
+  - title: "A characterization of Banach spaces with numerical index one"
+    authors:
+      - "Subhadip Pal"
+      - "Saikat Roy"
+      - "Debmalya Sain"
+    id: "arXiv:2604.03690"
+    type: paper
+    location: "https://arxiv.org/abs/2604.03690"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Transitivity of the norm on Banach spaces"
+    authors:
+      - "Julio Becerra Guerrero"
+      - "Ángel Rodríguez-Palacios"
+    id: "Extracta Math. 17 (2002), no. 1, 1-58"
+    type: paper
+    location: "Extracta Math. 17 (2002), no. 1, 1-58"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference (2002) surfaced in bib."
+  - title: "The Lie algebra of a Banach space"
+    authors:
+      - "Haskell Rosenthal"
+    id: "doi:10.1007/bfb0074702"
+    type: paper
+    location: "https://doi.org/10.1007/bfb0074702"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the variational principle"
+    authors:
+      - "Ivar Ekeland"
+    id: "doi:10.1016/0022-247x(74)90025-0"
+    type: paper
+    location: "https://doi.org/10.1016/0022-247x(74)90025-0"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Ekeland.lean states and proves a form of Ekeland's variational principle without a bound on the distance from the starting point: for a lower semicontinuous real function f bounded below on a complete metric space, a point x0 and eps > 0, there is a point x with f(x) <= f(x0) such that f(x) < f(y) + eps dist(x, y) for every y != x (exists_ekeland_strict; exists_ekeland is the non-strict form). It is a step in the proof of claimA. The original article was not read."
+  - title: "Functional Hilbertian sums"
+    authors:
+      - "Haskell Rosenthal"
+    id: "doi:10.2140/pjm.1986.124.417"
+    type: paper
+    location: "https://doi.org/10.2140/pjm.1986.124.417"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference (1986) surfaced in bib, litsearch."
 
 related_formalizations:
   - id: "https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
