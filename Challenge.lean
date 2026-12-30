@@ -46,10 +46,10 @@ def Smooth (X : Type*) [NormedAddCommGroup X] [NormedSpace ℝ X] : Prop :=
 def UniformlySmooth (X : Type*) [NormedAddCommGroup X] [NormedSpace ℝ X] : Prop :=
   ∃ D : X → StrongDual ℝ X, ∀ ε > 0, ∃ δ > 0, ∀ x y : X, ‖x‖ = 1 → ‖y‖ ≤ δ →
     |‖x + y‖ - ‖x‖ - D x y| ≤ ε * ‖y‖
-/-- (A) Uniformly convex, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space. -/
+/-- (A) `X` complete and uniformly convex, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space. -/
 theorem claimA [CompleteSpace X] [UniformConvexSpace X] (hdim : 2 ≤ Module.rank ℝ X)
     (h : secondNumericalIndex X = 1) : NormFromInnerProduct X := sorry
-/-- (B) Uniformly smooth, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space. -/
+/-- (B) `X` complete and uniformly smooth, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space. -/
 theorem claimB [CompleteSpace X] (hus : UniformlySmooth X) (hdim : 2 ≤ Module.rank ℝ X)
     (h : secondNumericalIndex X = 1) : NormFromInnerProduct X := sorry
 /-- (C) `X` complete, uniformly convex and smooth, `g` a surjective linear isometry of `X`:

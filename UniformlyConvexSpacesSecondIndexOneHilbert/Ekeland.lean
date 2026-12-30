@@ -12,8 +12,9 @@ public import Mathlib.Topology.Semicontinuity.Basic
 public import Mathlib.Topology.UniformSpace.UniformEmbedding
 
 /-! Ekeland's variational principle (Ekeland 1974), which Mathlib lacks: a lower semicontinuous
-function bounded below on a complete metric space has a point `x` below `f x₀` at which
-`f + ε * dist x ·` is strictly minimized. The proof picks `x (n + 1)` in the nested closed sets
+function bounded below on a complete metric space has, for any starting point
+`x₀` and `ε > 0`, a point `x` with `f x ≤ f x₀` at which `f + ε * dist x ·` is strictly minimized.
+The proof picks `x (n + 1)` in the nested closed sets
 `S (x n) = {y | f y + ε * dist (x n) y ≤ f (x n)}` within `2⁻ⁿ` of the infimum of `f` there,
 so the diameters shrink and the Cauchy limit works. The maximizing corollary on a closed set of a
 Banach space is the form used on the closure of an isometry orbit. -/

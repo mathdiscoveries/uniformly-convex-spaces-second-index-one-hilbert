@@ -93,7 +93,8 @@ theorem norm_sub_norm_le_norm_add (a b : X) : ‖a‖ - ‖b‖ ≤ ‖a + b‖ 
   rw [norm_neg, add_neg_cancel_right] at h
   linarith
 
-/-- `‖e^S y‖ ≥ (1 - ‖S‖² / n) ‖y‖` for `S ∈ Z(X)` and every `n ≥ ‖S‖`. -/
+/-- `‖e^S y‖ ≥ (1 - ‖S‖² / n) ‖y‖` for `S ∈ Z(X)` and every positive integer
+`n ≥ ‖S‖`. -/
 theorem norm_exp_apply_ge [CompleteSpace X] {S : X →L[ℝ] X} (hS : S ∈ skewHermitian X)
     (y : X) (n : ℕ) (hn : 0 < n) (hSn : ‖S‖ ≤ n) :
     (1 - ‖S‖ ^ 2 / n) * ‖y‖ ≤ ‖NormedSpace.exp S y‖ := by

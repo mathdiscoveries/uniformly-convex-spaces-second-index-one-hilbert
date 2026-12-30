@@ -15,8 +15,9 @@ public import Mathlib.Analysis.InnerProductSpace.Dual
 public import Mathlib.Analysis.InnerProductSpace.OfNorm
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
-/-! Claim (B) reduced to claim (A) by duality. If `X` is
-uniformly smooth, `X*` is uniformly convex (`USDual`) and complete, hence reflexive
+/-! Claim (B) reduced to claim (A) by duality. Under the hypotheses
+of (B), including completeness, rank at least two and second index one, `X*` is
+uniformly convex (`USDual`) and complete, hence reflexive
 (`MilmanPettis`); then `X` is reflexive, since a nonzero functional on `X**` vanishing on the
 closed subspace `J_X X` would be `J_{X*} f` with `f = 0`. Corollary 6.4 of KLMM (`DualIndex`)
 gives `n'(X*) = n'(X) = 1`, and `dim X* ≥ 2`. Claim (A) makes the norm of `X*` an inner-product

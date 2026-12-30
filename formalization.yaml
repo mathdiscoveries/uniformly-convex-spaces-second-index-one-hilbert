@@ -26,10 +26,10 @@ sources:
     note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "On a second numerical index for Banach spaces"
     authors:
-      - "S. K. Kim"
-      - "H. J. Lee"
-      - "M. Martín"
-      - "J. Merí"
+      - "Sun Kwang Kim"
+      - "Han Ju Lee"
+      - "Miguel Martín"
+      - "Javier Merí"
     id: "https://arxiv.org/abs/1604.06198"
     type: paper
     location: "arXiv:1604.06198v1 (2016)"
@@ -194,12 +194,12 @@ alignment:
   namespace: "UniformlyConvexSpacesSecondIndexOneHilbert"
   theorems:
     - name: "claimA"
-      informal: "(A) Uniformly convex, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space."
+      informal: "(A) `X` complete and uniformly convex, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space."
     - name: "claimB"
-      informal: "(B) Uniformly smooth, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space."
+      informal: "(B) `X` complete and uniformly smooth, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space."
     - name: "claimC"
       informal: "(C) `X` complete, uniformly convex and smooth, `g` a surjective linear isometry of `X`: if `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then `g - g⁻¹ ∈ Z(X)`."
     - name: "claimD"
       informal: "(D) `ℓ∞²` (`Fin 2 → ℝ`, sup norm) has `n = n' = 1`; its norm is not from an inner product."
 
-acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to S. K. Kim, and Miguel Martín and cited authors in sources."
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Sun Kwang Kim, and Miguel Martín and cited authors in sources."

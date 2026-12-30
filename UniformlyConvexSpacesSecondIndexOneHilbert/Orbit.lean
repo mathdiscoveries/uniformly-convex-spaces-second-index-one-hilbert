@@ -14,7 +14,8 @@ public import Mathlib.Topology.Order.LeftRightNhds
 /-! Every unit vector has a dense isometry orbit in the unit sphere. Let `K` be the closure of the orbit of a
 unit vector `x₀` under the surjective linear isometries of a complete uniformly convex space `X`
 with `n'(X) = 1`. Then `K` is closed, lies in the unit sphere and is invariant under every
-isometry, in particular under `-1` and under `e^S` for `S ∈ Z(X)`. For a unit functional `f` and
+surjective linear isometry, in particular under `-1` and under `e^S` for `S ∈ Z(X)`.
+For a unit functional `f` and
 `η > 0`, Ekeland's principle gives `x ∈ K` with `f z ≤ f x + η ‖z - x‖` on `K`. Testing with
 `z = e^{tS} x` for small `t > 0` gives `|f (S x)| ≤ η ‖S x‖` for `S ∈ Z(X)`, hence
 `|f| ≤ η ‖·‖` on the kernel of the state at `x`, so `1 = ‖f‖ ≤ |f x| + 2 η`. Choosing the sign

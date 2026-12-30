@@ -3,7 +3,8 @@
   "discipline": "pure-math",
   "target": "UniformlyConvexSpacesSecondIndexOneHilbert",
   "spec_module": "UniformlyConvexSpacesSecondIndexOneHilbert",
-  "sources_sha256": "b923b1713322ff957b8e12084e7616da49d743d2149380d70846e0e6c7b141f3",
+  "sources_sha256": "e5699ac5279718020986e0b7d583b9abeb661e1b02d99e3584283267145ba548",
+  "spec_sha256": "81d34d9969a775ba27bc33756048f7658a73a37147654d5e63375d22b42850f3",
   "claims": [
     {
       "claim_id": "A",

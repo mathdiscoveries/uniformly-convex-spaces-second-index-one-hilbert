@@ -23,12 +23,12 @@ namespace UniformlyConvexSpacesSecondIndexOneHilbert
 universe u
 variable {X : Type u} [NormedAddCommGroup X] [NormedSpace ℝ X]
 
-/-- (A) Uniformly convex, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space. -/
+/-- (A) `X` complete and uniformly convex, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space. -/
 theorem claimA [CompleteSpace X] [UniformConvexSpace X] (hdim : 2 ≤ Module.rank ℝ X)
     (h : secondNumericalIndex X = 1) : NormFromInnerProduct X :=
   claimA_holds hdim h
 
-/-- (B) Uniformly smooth, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space. -/
+/-- (B) `X` complete and uniformly smooth, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space. -/
 theorem claimB [CompleteSpace X] (hus : UniformlySmooth X) (hdim : 2 ≤ Module.rank ℝ X)
     (h : secondNumericalIndex X = 1) : NormFromInnerProduct X :=
   claimB_holds hus hdim h
