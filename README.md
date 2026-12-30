@@ -1,4 +1,4 @@
-# Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert
+# Second numerical index one and Hilbert space structure
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 

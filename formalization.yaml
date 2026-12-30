@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert"
+  name: "Second numerical index one and Hilbert space structure"
   description: "Every uniformly convex real Banach space X with dim X >= 2 and second numerical index n'(X) = 1 is Hilbert, without assuming smoothness or n(X) = 0. Here n'(X) = 1 means every bounded operator T satisfies v(T) = dist(T, Z(X)) for Z(X) = {S : v(S) = 0}. By reflexivity and duality, every uniformly smooth real Banach space with dim X >= 2 and n'(X) = 1 is also Hilbert. For any uniformly convex, smooth real Banach space X, any surjective linear isometry g satisfying the n'(X) = 1 equality at 3I +/- (g - g^{-1}) has g - g^{-1} in Z(X). Uniform convexity cannot be deleted without adding n(X) = 0: l_infinity^2 has n = n' = 1 and is not Hilbert. This settles Problem 10.5 of Kim, Lee, Martín and Merí for uniformly convex and uniformly smooth real Banach spaces of dimension >= 2; the general case stays open. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page and archive: https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["46B20", "47A12"]
 
 sources:
-  - title: "Uniformly convex or uniformly smooth real Banach spaces with second numerical index one are Hilbert"
+  - title: "Second numerical index one and Hilbert space structure"
     authors:
       - "Tyler B. Hughes"
     id: "https://mathdiscoveries.org/results/uniformly-convex-spaces-second-index-one-hilbert"
