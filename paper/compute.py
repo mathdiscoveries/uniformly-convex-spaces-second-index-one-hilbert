@@ -72,7 +72,8 @@ def _exact_ln2_upper() -> F:
 def _bessel_j_enclosure(k: int, two_t: F, terms: int = 45) -> tuple[F, F]:
     """Rigorous rational enclosure [lo, hi] for J_k(2t) = sum_{m>=0} (-1)^m t^{k+2m}/(m!(k+m)!).
 
-    For k >= 0 and t = two_t / 2 >= 0, once (m+1)(k+m+1) > t^2 the alternating terms
+    For k >= 0 and t = two_t / 2 > 0 (positive t only: at t = 0 the tail vanishes and
+    the strict-decrease assertion below fails), once (m+1)(k+m+1) > t^2 the alternating terms
     decrease strictly in magnitude, so consecutive partial sums bracket J_k(2t).
     """
     t = two_t / 2
@@ -100,7 +101,7 @@ def _bessel_j_enclosure(k: int, two_t: F, terms: int = 45) -> tuple[F, F]:
 
 
 def _rat_up(val: F, digits: int) -> str:
-    """Format a nonnegative Fraction rounded strictly UPWARD to `digits` decimals."""
+    """Format a nonnegative Fraction rounded toward positive infinity (ceiling) to `digits` decimals."""
     scale = 10 ** digits
     num = val.numerator * scale
     den = val.denominator
@@ -112,7 +113,7 @@ def _rat_up(val: F, digits: int) -> str:
 
 
 def _rat_down(val: F, digits: int) -> str:
-    """Format a nonnegative Fraction rounded strictly DOWNWARD to `digits` decimals."""
+    """Format a nonnegative Fraction rounded downward (floor) to `digits` decimals."""
     scale = 10 ** digits
     q = (val.numerator * scale) // val.denominator
     whole, frac = divmod(q, scale)
