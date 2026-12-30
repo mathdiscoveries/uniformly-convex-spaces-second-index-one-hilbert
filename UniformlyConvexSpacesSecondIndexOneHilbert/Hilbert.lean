@@ -15,7 +15,7 @@ operator `S` with `⟪x, S x⟫ = 0` for all `x` has numerical radius zero; mult
 `ℂ`, as a real Hilbert space, is one, so `n(ℂ) = 0`. Conversely (KLMM Theorem 3.3),
 on every real Hilbert space `v(T) = dist(T, Z(H))` for every `T`:
 the skew part `(T - T†) / 2` lies in `Z(H)` and the norm of the symmetric part is its numerical
-radius, giving `n'(H) = 1`. -/
+radius, giving `n'(H) = 1` when `H` is nonzero. -/
 
 public section
 

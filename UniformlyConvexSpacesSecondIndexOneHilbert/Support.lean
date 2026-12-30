@@ -161,7 +161,8 @@ theorem norm_eq_abs_apply_of_vanish (h : secondNumericalIndex X = 1) {x : X} (hx
   rw [smul_apply, smul_eq_mul, abs_mul, abs_inv, abs_norm] at e
   exact (inv_mul_eq_one₀ hpos.ne').mp e
 
-/-- Two states at the same point coincide when `n'(X) = 1`. -/
+/-- In a complete uniformly convex space with `n'(X) = 1`, two states at the same point
+coincide. -/
 theorem state_eq_of_secondNumericalIndex_eq_one (h : secondNumericalIndex X = 1) {x : X}
     {f g : StrongDual ℝ X} (hf : IsState x f) (hg : IsState x g) : f = g := by
   have e := norm_eq_abs_apply_of_vanish h hf.1 (f := f - g) fun S hS => by

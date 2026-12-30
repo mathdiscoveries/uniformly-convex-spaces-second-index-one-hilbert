@@ -11,7 +11,8 @@ set_option autoImplicit false
 
 /-! Axiom footprints of the 231 explicitly queried public theorems in the library
 (excluding compiler-generated auxiliary theorems such as `*.eq_1` and instances):
-first the four theorems of `Challenge.lean`, then the rest. The kernel gate reads
+first the four proved library theorems matching the specifications in `Challenge.lean`, then the rest.
+The kernel gate reads
 this output and requires only `propext`, `Classical.choice` and `Quot.sound`. -/
 
 #print axioms UniformlyConvexSpacesSecondIndexOneHilbert.claimA

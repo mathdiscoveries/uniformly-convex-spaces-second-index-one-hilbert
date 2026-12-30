@@ -33,7 +33,8 @@ theorem claimB [CompleteSpace X] (hus : UniformlySmooth X) (hdim : 2 ≤ Module.
     (h : secondNumericalIndex X = 1) : NormFromInnerProduct X :=
   claimB_holds hus hdim h
 
-/-- (C) If `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then `g - g⁻¹ ∈ Z(X)`. -/
+/-- (C) `X` complete, uniformly convex and smooth, `g` a surjective linear isometry of `X`:
+if `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then `g - g⁻¹ ∈ Z(X)`. -/
 theorem claimC [CompleteSpace X] [UniformConvexSpace X] (hs : Smooth X) (g : X ≃ₗᵢ[ℝ] X)
     (h : ∀ T ∈ ({(3 : ℝ) • ContinuousLinearMap.id ℝ X + ((g : X →L[ℝ] X) - g.symm),
       (3 : ℝ) • ContinuousLinearMap.id ℝ X + ((g.symm : X →L[ℝ] X) - g)} : Set (X →L[ℝ] X)),

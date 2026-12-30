@@ -13,9 +13,9 @@ public import Mathlib.Analysis.Calculus.Deriv.Comp
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Calculus.MeanValue
 
-/-! Claim (C): for a surjective linear isometry `g` of a complete uniformly convex space, if
-`v = dist(·, Z(X))` at `3I + (g - g⁻¹)` and at `3I + (g⁻¹ - g)`, then `g - g⁻¹ ∈ Z(X)`;
-smoothness is not used.
+/-! Claim (C): for a surjective linear isometry `g` of a complete uniformly convex smooth
+space, if `v = dist(·, Z(X))` at `3I + (g - g⁻¹)` and at `3I + (g⁻¹ - g)`, then
+`g - g⁻¹ ∈ Z(X)`. The theorem assumes smoothness, but the proof does not use it.
 
 For a unit `u` of `L(X)` whose integer powers are isometries put `A = u - u⁻¹`,
 `T = 3I + A`, `q = v(T)` and `M = q - 3`, so that `f (A x) ≤ M` for every state. If there are no
@@ -382,8 +382,9 @@ theorem state_apply_sub_inv_nonpos [CompleteSpace X] [UniformConvexSpace X]
     fun k => norm_le_one_of_mem_isometries (hu k)
   exact not_forall_exp_mul_le_norm_exp u hu1 hM hexp
 
-/-- **Claim (C).** If `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then
-`g - g⁻¹ ∈ Z(X)`. The smoothness hypothesis of the statement is not needed. -/
+/-- **Claim (C).** For a surjective linear isometry `g` of a complete uniformly convex smooth
+space `X`: if `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then
+`g - g⁻¹ ∈ Z(X)`. The proof does not use the smoothness hypothesis. -/
 theorem claimC_holds [CompleteSpace X] [UniformConvexSpace X] (_hs : Smooth X) (g : X ≃ₗᵢ[ℝ] X)
     (h : ∀ T ∈ ({(3 : ℝ) • ContinuousLinearMap.id ℝ X + ((g : X →L[ℝ] X) - g.symm),
       (3 : ℝ) • ContinuousLinearMap.id ℝ X + ((g.symm : X →L[ℝ] X) - g)} : Set (X →L[ℝ] X)),

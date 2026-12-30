@@ -39,7 +39,7 @@ open Filter Topology
 /-! ### A norming functional at every point -/
 
 /-- A norming functional at `x`: norm at most one and value `‖x‖` at `x`. At a unit vector of a
-space with `n'(X) = 1` this is the unique state functional. -/
+complete uniformly convex space with `n'(X) = 1` this is the unique state functional. -/
 noncomputable def normingDual (x : X) : StrongDual ℝ X :=
   Classical.choose (exists_dual_le_one x)
 

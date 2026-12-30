@@ -33,9 +33,9 @@ sources:
     id: "https://arxiv.org/abs/1604.06198"
     type: paper
     location: "arXiv:1604.06198v1 (2016)"
-    relationship: background
+    relationship: formalizes
     author_endorsement: not-contacted
-    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). definitions of v, Z(X), n(X), n'(X) (pp. 1-2, including n'=n when Z={0}); Example 2.2 (n(l_inf^2) = 1, n(l_p^2) > 0); Theorem 3.3 (n'(H) = 1); Example 5.11 (dimension two); Corollary 6.4. Published/alternate record: https://doi.org/10.1017/prm.2018.75."
+    note: "claimD formalizes the value n(l_inf^2) = 1 of Example 2.2 (n(l_inf^2) = 1, n(l_p^2) > 0 for 1 < p < infinity, p != 2; n(l_2^2) = 0), and n'(l_inf^2) = 1, which follows from it; the other values are outside claimD. Hilbert.lean separately proves n(l_2^2) = 0 for the real Euclidean plane modeled by ℂ (numericalIndex_complex). secondNumericalIndex_of_inner formalizes Theorem 3.3 (n'(H) = 1) for nonzero real Hilbert spaces H. secondNumericalIndex_dual formalizes Corollary 6.4 (n'(X*) = n'(X) for reflexive X) for real spaces, a step in the proof of claimB. The paper also poses Problem 10.5, which claimA and claimB answer for uniformly convex and for uniformly smooth real Banach spaces of dimension at least 2, supplies the definitions of v, Z(X), n(X), n'(X) (pp. 1-2, including n'=n when Z={0}), and settles dimension two (Example 5.11), which is context only. Published/alternate record: https://doi.org/10.1017/prm.2018.75."
   - title: "Finite-dimensional Banach spaces with numerical index zero"
     authors:
       - "Miguel Martín"
@@ -173,14 +173,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks) and local specification comparisons. Independent Palomar Comparator verification is pending submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: "None."
 
@@ -198,7 +198,7 @@ alignment:
     - name: "claimB"
       informal: "(B) Uniformly smooth, `dim X ≥ 2` and `n'(X) = 1`: `X` is a Hilbert space."
     - name: "claimC"
-      informal: "(C) If `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then `g - g⁻¹ ∈ Z(X)`."
+      informal: "(C) `X` complete, uniformly convex and smooth, `g` a surjective linear isometry of `X`: if `v = dist(·, Z(X))` at `3I + g - g⁻¹` and at `3I + g⁻¹ - g`, then `g - g⁻¹ ∈ Z(X)`."
     - name: "claimD"
       informal: "(D) `ℓ∞²` (`Fin 2 → ℝ`, sup norm) has `n = n' = 1`; its norm is not from an inner product."
 
