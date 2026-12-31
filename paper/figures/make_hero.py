@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the Page-1 wide hero graphic at 1:1 print scale (6.50 x 1.75 in, 300 DPI)."""
+"""Generate the page-one graphic at 6.50 x 1.75 in and 300 DPI.
+
+The illustrated edition scales it to 0.96 of the line width.
+"""
 
 # Standard Library
 import hashlib

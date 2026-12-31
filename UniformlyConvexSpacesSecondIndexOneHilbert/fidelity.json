@@ -4,7 +4,6 @@
   "target": "UniformlyConvexSpacesSecondIndexOneHilbert",
   "spec_module": "UniformlyConvexSpacesSecondIndexOneHilbert",
   "sources_sha256": "e5699ac5279718020986e0b7d583b9abeb661e1b02d99e3584283267145ba548",
-  "spec_sha256": "81d34d9969a775ba27bc33756048f7658a73a37147654d5e63375d22b42850f3",
   "claims": [
     {
       "claim_id": "A",

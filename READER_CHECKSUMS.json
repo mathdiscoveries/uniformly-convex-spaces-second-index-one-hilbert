@@ -933,14 +933,14 @@
       "path": "UniformlyConvexSpacesSecondIndexOneHilbert/fidelity.json",
       "source_sha256": "7f5f04af632f2b07c90e830407f0f626fc6a1dd95bf893e97d18f68fd3f2ec6a",
       "source_lines": 197,
-      "reader_sha256": "a9bf235a80d13b41932e99403c5f589c2faa6dc4181259d530c8bfc7b1a397a9",
-      "reader_lines": 153,
+      "reader_sha256": "90a1b59d4c66d584d73855eb7462d0cb691e709aa15e58e75f91eb1b063b6193",
+      "reader_lines": 152,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "UniformlyConvexSpacesSecondIndexOneHilbert/receipt.json",
-      "source_sha256": "36f8063acf56408f1ca105ea656b305e7a0f9e6e4b608992346255e92e7ba0ac",
-      "source_lines": 2967,
+      "source_sha256": "4d85287a469846478beb6f6fe0bf57b545b3f8aebca19c208d870bf0bd469ad1",
+      "source_lines": 2962,
       "reader_sha256": "6de1bdb8dc1fe410e05a01f01bb507b93b70161ce7de1db068b7e273a7800abb",
       "reader_lines": 2306,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
