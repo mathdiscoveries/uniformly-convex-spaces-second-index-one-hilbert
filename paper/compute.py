@@ -75,6 +75,7 @@ def _bessel_j_enclosure(k: int, two_t: F, terms: int = 45) -> tuple[F, F]:
     For k >= 0 and t = two_t / 2 > 0 (positive t only: at t = 0 the tail vanishes and
     the strict-decrease assertion below fails), once (m+1)(k+m+1) > t^2 the alternating terms
     decrease strictly in magnitude, so consecutive partial sums bracket J_k(2t).
+    For negative orders use J_{-k}(2t) = (-1)^k J_k(2t).
     """
     t = two_t / 2
     ak = abs(k)

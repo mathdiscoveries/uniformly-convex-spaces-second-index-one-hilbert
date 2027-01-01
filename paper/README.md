@@ -16,7 +16,9 @@ The timed programs ran in a fresh copy without their recorded output. They ended
 The timed runs used Python 3.11.2.
 The Python import scan found matplotlib, numpy.
 
-These files belong to the edition 2026-12-30-v11 of the paper.
+These files belong to the edition 2026-12-31-v10 of the paper.
+<!-- One edition, two numbers: readers count the editions that were published, the folder below is numbered by draft. -->
+<!-- edition folder 2026-12-31-v12 -->
 
 ## Checksums
 
@@ -24,4 +26,3 @@ These files belong to the edition 2026-12-30-v11 of the paper.
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `8e0554a0c4e62b6625f05633c7234fe40b530dbb0cd0f3dd8d20ae4dd124dad5`; of this copy: `30dbe9088ceb4eb417f1f482a3c381be217f338e98523111f425858ef08fbd89`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. Also, the description explains local file access. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `e46084afd6a7709245362cf87a8d4a1d521dc233348d2c63a7a5fe151cdf1d5c`.
-- `figures/make_hero.py`: the words are those of the corrected paper; the code and the recorded output are the same. SHA-256 of the original: `82bcc2641451d22ec55e4d190c0f6c98ebb865fb0202bdadcef136e347176f88`; of this copy: `c0cf8f943c94c2bb6a0b97ca9f5514a0e567a1c6185a7be8006849115025f7c1`.
